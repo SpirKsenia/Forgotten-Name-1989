@@ -1,0 +1,4214 @@
+fileFormatVersion: 2
+guid: 9bbad631efd27de49b3a190198afc553
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -264555929484895453
+    second: "TopDownHouse_DoorsAndWindows \u2014 \u043A\u043E\u043F\u0438\u044F_0"
+  - first:
+      213: -5453342344496737271
+    second: "TopDownHouse_DoorsAndWindows \u2014 \u043A\u043E\u043F\u0438\u044F_1"
+  - first:
+      213: -1492356567618771002
+    second: "TopDownHouse_DoorsAndWindows \u2014 \u043A\u043E\u043F\u0438\u044F_2"
+  - first:
+      213: -299284828765107191
+    second: "TopDownHouse_DoorsAndWindows \u2014 \u043A\u043E\u043F\u0438\u044F_3"
+  - first:
+      213: 6110580421731790429
+    second: "TopDownHouse_DoorsAndWindows \u2014 \u043A\u043E\u043F\u0438\u044F_4"
+  - first:
+      213: 339269287983682730
+    second: "TopDownHouse_DoorsAndWindows \u2014 \u043A\u043E\u043F\u0438\u044F_5"
+  - first:
+      213: -4764709013503150020
+    second: "TopDownHouse_DoorsAndWindows \u2014 \u043A\u043E\u043F\u0438\u044F_6"
+  - first:
+      213: -4648766210445323473
+    second: "TopDownHouse_DoorsAndWindows \u2014 \u043A\u043E\u043F\u0438\u044F_7"
+  - first:
+      213: 5589624838170138703
+    second: "TopDownHouse_DoorsAndWindows \u2014 \u043A\u043E\u043F\u0438\u044F_8"
+  - first:
+      213: 3679030862439170546
+    second: "TopDownHouse_DoorsAndWindows \u2014 \u043A\u043E\u043F\u0438\u044F_9"
+  - first:
+      213: 306012738041392181
+    second: "TopDownHouse_DoorsAndWindows \u2014 \u043A\u043E\u043F\u0438\u044F_10"
+  - first:
+      213: 5163638606400697778
+    second: "TopDownHouse_DoorsAndWindows \u2014 \u043A\u043E\u043F\u0438\u044F_11"
+  - first:
+      213: 1412401855383010501
+    second: "TopDownHouse_DoorsAndWindows \u2014 \u043A\u043E\u043F\u0438\u044F_12"
+  - first:
+      213: 7706617467449455099
+    second: "TopDownHouse_DoorsAndWindows \u2014 \u043A\u043E\u043F\u0438\u044F_13"
+  - first:
+      213: 4388520072115213052
+    second: "TopDownHouse_DoorsAndWindows \u2014 \u043A\u043E\u043F\u0438\u044F_14"
+  - first:
+      213: -8926918299250712561
+    second: "TopDownHouse_DoorsAndWindows \u2014 \u043A\u043E\u043F\u0438\u044F_15"
+  - first:
+      213: 2122854821352907158
+    second: "TopDownHouse_DoorsAndWindows \u2014 \u043A\u043E\u043F\u0438\u044F_16"
+  - first:
+      213: -2227717963659767661
+    second: "TopDownHouse_DoorsAndWindows \u2014 \u043A\u043E\u043F\u0438\u044F_17"
+  - first:
+      213: -2643776767786327434
+    second: "TopDownHouse_DoorsAndWindows \u2014 \u043A\u043E\u043F\u0438\u044F_18"
+  - first:
+      213: -5705779355810669603
+    second: "TopDownHouse_DoorsAndWindows \u2014 \u043A\u043E\u043F\u0438\u044F_19"
+  - first:
+      213: -1712258919415841189
+    second: "TopDownHouse_DoorsAndWindows \u2014 \u043A\u043E\u043F\u0438\u044F_20"
+  - first:
+      213: -3369771105506975573
+    second: "TopDownHouse_DoorsAndWindows \u2014 \u043A\u043E\u043F\u0438\u044F_21"
+  - first:
+      213: 5659093517642169625
+    second: "TopDownHouse_DoorsAndWindows \u2014 \u043A\u043E\u043F\u0438\u044F_22"
+  - first:
+      213: -4772900394316579119
+    second: "TopDownHouse_DoorsAndWindows \u2014 \u043A\u043E\u043F\u0438\u044F_23"
+  - first:
+      213: -704161065396842607
+    second: "TopDownHouse_DoorsAndWindows \u2014 \u043A\u043E\u043F\u0438\u044F_24"
+  - first:
+      213: 5730704885665433593
+    second: "TopDownHouse_DoorsAndWindows \u2014 \u043A\u043E\u043F\u0438\u044F_25"
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 16
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: "TopDownHouse_DoorsAndWindows \u2014 \u043A\u043E\u043F\u0438\u044F_0"
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 144
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 32b54d7a8cb145cf0800000000000000
+      internalID: -264555929484895453
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "TopDownHouse_DoorsAndWindows \u2014 \u043A\u043E\u043F\u0438\u044F_1"
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 144
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9041dadd706d154b0800000000000000
+      internalID: -5453342344496737271
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "TopDownHouse_DoorsAndWindows \u2014 \u043A\u043E\u043F\u0438\u044F_2"
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 144
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6c7acdccb951a4be0800000000000000
+      internalID: -1492356567618771002
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "TopDownHouse_DoorsAndWindows \u2014 \u043A\u043E\u043F\u0438\u044F_3"
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 144
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 90ccacea80ab8dbf0800000000000000
+      internalID: -299284828765107191
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "TopDownHouse_DoorsAndWindows \u2014 \u043A\u043E\u043F\u0438\u044F_4"
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 144
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d5ea7c0b4842dc450800000000000000
+      internalID: 6110580421731790429
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "TopDownHouse_DoorsAndWindows \u2014 \u043A\u043E\u043F\u0438\u044F_5"
+      rect:
+        serializedVersion: 2
+        x: 112
+        y: 144
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aa49771be9355b400800000000000000
+      internalID: 339269287983682730
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "TopDownHouse_DoorsAndWindows \u2014 \u043A\u043E\u043F\u0438\u044F_6"
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 144
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c38fa00956a50edb0800000000000000
+      internalID: -4764709013503150020
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "TopDownHouse_DoorsAndWindows \u2014 \u043A\u043E\u043F\u0438\u044F_7"
+      rect:
+        serializedVersion: 2
+        x: 144
+        y: 144
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f23519603c34c7fb0800000000000000
+      internalID: -4648766210445323473
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "TopDownHouse_DoorsAndWindows \u2014 \u043A\u043E\u043F\u0438\u044F_8"
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 144
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f48d4dadc26529d40800000000000000
+      internalID: 5589624838170138703
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "TopDownHouse_DoorsAndWindows \u2014 \u043A\u043E\u043F\u0438\u044F_9"
+      rect:
+        serializedVersion: 2
+        x: 176
+        y: 144
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2f1c269b31b8e0330800000000000000
+      internalID: 3679030862439170546
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "TopDownHouse_DoorsAndWindows \u2014 \u043A\u043E\u043F\u0438\u044F_10"
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 144
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 53ca3b3c6fc2f3400800000000000000
+      internalID: 306012738041392181
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "TopDownHouse_DoorsAndWindows \u2014 \u043A\u043E\u043F\u0438\u044F_11"
+      rect:
+        serializedVersion: 2
+        x: 208
+        y: 144
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2b5b10354fde8a740800000000000000
+      internalID: 5163638606400697778
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "TopDownHouse_DoorsAndWindows \u2014 \u043A\u043E\u043F\u0438\u044F_12"
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 144
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5ccf436110cd99310800000000000000
+      internalID: 1412401855383010501
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "TopDownHouse_DoorsAndWindows \u2014 \u043A\u043E\u043F\u0438\u044F_13"
+      rect:
+        serializedVersion: 2
+        x: 240
+        y: 144
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bf1352751c763fa60800000000000000
+      internalID: 7706617467449455099
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "TopDownHouse_DoorsAndWindows \u2014 \u043A\u043E\u043F\u0438\u044F_14"
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 144
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cf2591411c727ec30800000000000000
+      internalID: 4388520072115213052
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "TopDownHouse_DoorsAndWindows \u2014 \u043A\u043E\u043F\u0438\u044F_15"
+      rect:
+        serializedVersion: 2
+        x: 272
+        y: 144
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f002a3a8a173d1480800000000000000
+      internalID: -8926918299250712561
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "TopDownHouse_DoorsAndWindows \u2014 \u043A\u043E\u043F\u0438\u044F_16"
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 128
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 69127707635e57d10800000000000000
+      internalID: 2122854821352907158
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "TopDownHouse_DoorsAndWindows \u2014 \u043A\u043E\u043F\u0438\u044F_17"
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 128
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3909d44a05e8511e0800000000000000
+      internalID: -2227717963659767661
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "TopDownHouse_DoorsAndWindows \u2014 \u043A\u043E\u043F\u0438\u044F_18"
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 128
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6726aaa790b6f4bd0800000000000000
+      internalID: -2643776767786327434
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "TopDownHouse_DoorsAndWindows \u2014 \u043A\u043E\u043F\u0438\u044F_19"
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 128
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ddbd52a08eff0d0b0800000000000000
+      internalID: -5705779355810669603
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "TopDownHouse_DoorsAndWindows \u2014 \u043A\u043E\u043F\u0438\u044F_20"
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 128
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b5e79b0b595dc38e0800000000000000
+      internalID: -1712258919415841189
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "TopDownHouse_DoorsAndWindows \u2014 \u043A\u043E\u043F\u0438\u044F_21"
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 128
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ba0a1e9880b2c31d0800000000000000
+      internalID: -3369771105506975573
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "TopDownHouse_DoorsAndWindows \u2014 \u043A\u043E\u043F\u0438\u044F_22"
+      rect:
+        serializedVersion: 2
+        x: 112
+        y: 128
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 91df6c53293298e40800000000000000
+      internalID: 5659093517642169625
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "TopDownHouse_DoorsAndWindows \u2014 \u043A\u043E\u043F\u0438\u044F_23"
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 128
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1de3078116043cdb0800000000000000
+      internalID: -4772900394316579119
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "TopDownHouse_DoorsAndWindows \u2014 \u043A\u043E\u043F\u0438\u044F_24"
+      rect:
+        serializedVersion: 2
+        x: 144
+        y: 128
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 19f4c58ed315a36f0800000000000000
+      internalID: -704161065396842607
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "TopDownHouse_DoorsAndWindows \u2014 \u043A\u043E\u043F\u0438\u044F_25"
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 128
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9f70fae1bbd878f40800000000000000
+      internalID: 5730704885665433593
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "TopDownHouse_DoorsAndWindows \u2014 \u043A\u043E\u043F\u0438\u044F_26"
+      rect:
+        serializedVersion: 2
+        x: 176
+        y: 128
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 782631dc0c950bf46a3d923bfc29e3aa
+      internalID: -155818518
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "TopDownHouse_DoorsAndWindows \u2014 \u043A\u043E\u043F\u0438\u044F_27"
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 128
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 40159031464100746b86ce432eb5b01f
+      internalID: -1279213684
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "TopDownHouse_DoorsAndWindows \u2014 \u043A\u043E\u043F\u0438\u044F_28"
+      rect:
+        serializedVersion: 2
+        x: 208
+        y: 128
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d727f0b4ea1f5a84cb753b27772ca2a1
+      internalID: -1034900420
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "TopDownHouse_DoorsAndWindows \u2014 \u043A\u043E\u043F\u0438\u044F_29"
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 128
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7b7ffb784658ad44491500b639a2e4a2
+      internalID: -2077036392
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "TopDownHouse_DoorsAndWindows \u2014 \u043A\u043E\u043F\u0438\u044F_30"
+      rect:
+        serializedVersion: 2
+        x: 240
+        y: 128
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9ac07353121a2b94ba7b32f63d168b60
+      internalID: -1173211504
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "TopDownHouse_DoorsAndWindows \u2014 \u043A\u043E\u043F\u0438\u044F_31"
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 128
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bf63479ad3cf7d34ca7c9e85bfbeb42d
+      internalID: 1487551685
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "TopDownHouse_DoorsAndWindows \u2014 \u043A\u043E\u043F\u0438\u044F_32"
+      rect:
+        serializedVersion: 2
+        x: 272
+        y: 128
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 353eea995d018414d8991c91eefed297
+      internalID: -1001965467
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "TopDownHouse_DoorsAndWindows \u2014 \u043A\u043E\u043F\u0438\u044F_33"
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 112
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6418a92c592119e488d47115e364a96e
+      internalID: 1914966485
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "TopDownHouse_DoorsAndWindows \u2014 \u043A\u043E\u043F\u0438\u044F_34"
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 112
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e52be06579e6ca942aa72b85462e9d5c
+      internalID: -1064400937
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "TopDownHouse_DoorsAndWindows \u2014 \u043A\u043E\u043F\u0438\u044F_35"
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 112
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cb36b8370683cf3488b33267022907c1
+      internalID: -1100399164
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "TopDownHouse_DoorsAndWindows \u2014 \u043A\u043E\u043F\u0438\u044F_36"
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 112
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: dbd731bcc453aad4bae9a11b6597e3b1
+      internalID: 2021351524
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "TopDownHouse_DoorsAndWindows \u2014 \u043A\u043E\u043F\u0438\u044F_37"
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 112
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9e31a7ca63a48ae4488e5d73eada1fb6
+      internalID: -1639344631
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "TopDownHouse_DoorsAndWindows \u2014 \u043A\u043E\u043F\u0438\u044F_38"
+      rect:
+        serializedVersion: 2
+        x: 80
+        y: 112
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9b427f966b3c16a4a95d59cb7e4c5282
+      internalID: -1747056338
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "TopDownHouse_DoorsAndWindows \u2014 \u043A\u043E\u043F\u0438\u044F_39"
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 112
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2fd6171ae76a9cb4fbd8a309a90a6df2
+      internalID: 731013189
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "TopDownHouse_DoorsAndWindows \u2014 \u043A\u043E\u043F\u0438\u044F_40"
+      rect:
+        serializedVersion: 2
+        x: 112
+        y: 112
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 031c9c98967619f49958604a9a543ac3
+      internalID: 1873903621
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "TopDownHouse_DoorsAndWindows \u2014 \u043A\u043E\u043F\u0438\u044F_41"
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 112
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b9e1055a779a96c41a2886cdb4a8dbc3
+      internalID: -892766370
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "TopDownHouse_DoorsAndWindows \u2014 \u043A\u043E\u043F\u0438\u044F_42"
+      rect:
+        serializedVersion: 2
+        x: 144
+        y: 112
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3a0119c686d3d0948ba5a686e4812398
+      internalID: -997266991
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "TopDownHouse_DoorsAndWindows \u2014 \u043A\u043E\u043F\u0438\u044F_43"
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 112
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e978743b60e711c4e8793d0728e45a77
+      internalID: -246847564
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "TopDownHouse_DoorsAndWindows \u2014 \u043A\u043E\u043F\u0438\u044F_44"
+      rect:
+        serializedVersion: 2
+        x: 176
+        y: 112
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8aad974e81f13ae4f9b0c575dee2744d
+      internalID: -253805842
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "TopDownHouse_DoorsAndWindows \u2014 \u043A\u043E\u043F\u0438\u044F_45"
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 112
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b4eccc79023b3e144bf18e62d73af51b
+      internalID: -108043434
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "TopDownHouse_DoorsAndWindows \u2014 \u043A\u043E\u043F\u0438\u044F_46"
+      rect:
+        serializedVersion: 2
+        x: 208
+        y: 112
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6f6b9930356ba7b4dbd7799d58f0da44
+      internalID: 74851681
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "TopDownHouse_DoorsAndWindows \u2014 \u043A\u043E\u043F\u0438\u044F_47"
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 112
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2389b46411fbeff4d91e00f4e69d4251
+      internalID: -601716044
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "TopDownHouse_DoorsAndWindows \u2014 \u043A\u043E\u043F\u0438\u044F_48"
+      rect:
+        serializedVersion: 2
+        x: 240
+        y: 112
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 45f2d58e744b0f849b5c6f3adad58c90
+      internalID: -1489920213
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "TopDownHouse_DoorsAndWindows \u2014 \u043A\u043E\u043F\u0438\u044F_49"
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 112
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 78c2de6791e5e0141af948c626017d7e
+      internalID: 1402670941
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "TopDownHouse_DoorsAndWindows \u2014 \u043A\u043E\u043F\u0438\u044F_50"
+      rect:
+        serializedVersion: 2
+        x: 272
+        y: 112
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d40d68a1658a60349b731a661a1f99d1
+      internalID: 953030435
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "TopDownHouse_DoorsAndWindows \u2014 \u043A\u043E\u043F\u0438\u044F_51"
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 96
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 84617e752ce6ad74286de446e8ab6474
+      internalID: 1207078638
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "TopDownHouse_DoorsAndWindows \u2014 \u043A\u043E\u043F\u0438\u044F_52"
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 96
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8d7e92c0cd42f1d46b3dc4cb43442c71
+      internalID: 974523086
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "TopDownHouse_DoorsAndWindows \u2014 \u043A\u043E\u043F\u0438\u044F_53"
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 96
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5a38e910e30b0ad48bdcb394f82e5ca1
+      internalID: 914847072
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "TopDownHouse_DoorsAndWindows \u2014 \u043A\u043E\u043F\u0438\u044F_54"
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 96
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 440f385d2d66afb4dab26acf9ae13afe
+      internalID: 1732550606
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "TopDownHouse_DoorsAndWindows \u2014 \u043A\u043E\u043F\u0438\u044F_55"
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 96
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cf23bbb0cb47a314488ec6d3e358ad73
+      internalID: 359424154
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "TopDownHouse_DoorsAndWindows \u2014 \u043A\u043E\u043F\u0438\u044F_56"
+      rect:
+        serializedVersion: 2
+        x: 80
+        y: 96
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 460099c81cd3e084d8a48624bdde1b3b
+      internalID: -361991433
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "TopDownHouse_DoorsAndWindows \u2014 \u043A\u043E\u043F\u0438\u044F_57"
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 96
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 028e79cbf6a73754393d3a6d0f8a4755
+      internalID: 1929410208
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "TopDownHouse_DoorsAndWindows \u2014 \u043A\u043E\u043F\u0438\u044F_58"
+      rect:
+        serializedVersion: 2
+        x: 112
+        y: 96
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4981a03732f84564ea23b2d129e88781
+      internalID: -1489057981
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "TopDownHouse_DoorsAndWindows \u2014 \u043A\u043E\u043F\u0438\u044F_59"
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 96
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5b2f6c86166ed2648921a75db2cc527c
+      internalID: -536187837
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "TopDownHouse_DoorsAndWindows \u2014 \u043A\u043E\u043F\u0438\u044F_60"
+      rect:
+        serializedVersion: 2
+        x: 144
+        y: 96
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: aaf200eef202a3548b6cc913b269f471
+      internalID: 590658166
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "TopDownHouse_DoorsAndWindows \u2014 \u043A\u043E\u043F\u0438\u044F_61"
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 96
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 73456b005ec17d647b04f791431f051b
+      internalID: 226999641
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "TopDownHouse_DoorsAndWindows \u2014 \u043A\u043E\u043F\u0438\u044F_62"
+      rect:
+        serializedVersion: 2
+        x: 176
+        y: 96
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8e6651b0edb8893439b479a45f75842a
+      internalID: 868595292
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "TopDownHouse_DoorsAndWindows \u2014 \u043A\u043E\u043F\u0438\u044F_63"
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 96
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8ec5dda56c6a25b4bb5e68e7aaf1148a
+      internalID: -1456323453
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "TopDownHouse_DoorsAndWindows \u2014 \u043A\u043E\u043F\u0438\u044F_64"
+      rect:
+        serializedVersion: 2
+        x: 208
+        y: 96
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 562b007cd967e254f9fdc0d25a44a05d
+      internalID: -1792267950
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "TopDownHouse_DoorsAndWindows \u2014 \u043A\u043E\u043F\u0438\u044F_65"
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 96
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8a2a6debe7b41314298753c5ee39fbed
+      internalID: 1325766674
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "TopDownHouse_DoorsAndWindows \u2014 \u043A\u043E\u043F\u0438\u044F_66"
+      rect:
+        serializedVersion: 2
+        x: 240
+        y: 96
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 813e55011dadcd94d8bb948a6bfff571
+      internalID: -36043442
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "TopDownHouse_DoorsAndWindows \u2014 \u043A\u043E\u043F\u0438\u044F_67"
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 96
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 490facaa8577498459321b13b3a16160
+      internalID: 190021854
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "TopDownHouse_DoorsAndWindows \u2014 \u043A\u043E\u043F\u0438\u044F_68"
+      rect:
+        serializedVersion: 2
+        x: 272
+        y: 96
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0933e8e25b938bb41a7d9b53a36321f7
+      internalID: -383814214
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "TopDownHouse_DoorsAndWindows \u2014 \u043A\u043E\u043F\u0438\u044F_69"
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 80
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3dacef184646bce438d646168cf77096
+      internalID: 765270892
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "TopDownHouse_DoorsAndWindows \u2014 \u043A\u043E\u043F\u0438\u044F_70"
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 80
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: daaee5f7f3619db49b3c9cee8a337a78
+      internalID: -721673037
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "TopDownHouse_DoorsAndWindows \u2014 \u043A\u043E\u043F\u0438\u044F_71"
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 80
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5cdbe0b6fe34d2349a1ed1c1cbe08990
+      internalID: 1446627599
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "TopDownHouse_DoorsAndWindows \u2014 \u043A\u043E\u043F\u0438\u044F_72"
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 80
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 44111d5f487b6394c98a8f6648de4443
+      internalID: 233579064
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "TopDownHouse_DoorsAndWindows \u2014 \u043A\u043E\u043F\u0438\u044F_73"
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 80
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e1e7273d1f40c2f48865b4540aee3335
+      internalID: 1890329607
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "TopDownHouse_DoorsAndWindows \u2014 \u043A\u043E\u043F\u0438\u044F_74"
+      rect:
+        serializedVersion: 2
+        x: 80
+        y: 80
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 316aa63b4409fe548819832a36fc814a
+      internalID: 1419241200
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "TopDownHouse_DoorsAndWindows \u2014 \u043A\u043E\u043F\u0438\u044F_75"
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 80
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a6ca8aad99f8fee4987c00840cad4246
+      internalID: 85420030
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "TopDownHouse_DoorsAndWindows \u2014 \u043A\u043E\u043F\u0438\u044F_76"
+      rect:
+        serializedVersion: 2
+        x: 112
+        y: 80
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c47c690a9acefd340b9f13258b0b9833
+      internalID: -483593227
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "TopDownHouse_DoorsAndWindows \u2014 \u043A\u043E\u043F\u0438\u044F_77"
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 80
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: beeae3a197b7a044d8bd860cdee26c9a
+      internalID: 1255186714
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "TopDownHouse_DoorsAndWindows \u2014 \u043A\u043E\u043F\u0438\u044F_78"
+      rect:
+        serializedVersion: 2
+        x: 144
+        y: 80
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fb8cd6435f31f5c4b899ab26896226a9
+      internalID: -1581526055
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "TopDownHouse_DoorsAndWindows \u2014 \u043A\u043E\u043F\u0438\u044F_79"
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 80
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b695b338c5623ac49bae826b2c28fe63
+      internalID: -1434950508
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "TopDownHouse_DoorsAndWindows \u2014 \u043A\u043E\u043F\u0438\u044F_80"
+      rect:
+        serializedVersion: 2
+        x: 176
+        y: 80
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c5d78eded23a99548ae41e3002540fcc
+      internalID: -134869823
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "TopDownHouse_DoorsAndWindows \u2014 \u043A\u043E\u043F\u0438\u044F_81"
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 80
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 15cd08146d904004e96594502308a8b2
+      internalID: 5283375
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "TopDownHouse_DoorsAndWindows \u2014 \u043A\u043E\u043F\u0438\u044F_82"
+      rect:
+        serializedVersion: 2
+        x: 208
+        y: 80
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a5b48b6f2b8d17e4e8035815a4c5e60a
+      internalID: -915776996
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "TopDownHouse_DoorsAndWindows \u2014 \u043A\u043E\u043F\u0438\u044F_83"
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 80
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 658045583fd6c204f8ff827134362f8c
+      internalID: 130083149
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "TopDownHouse_DoorsAndWindows \u2014 \u043A\u043E\u043F\u0438\u044F_84"
+      rect:
+        serializedVersion: 2
+        x: 240
+        y: 80
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ca945180266497a4c96df03adc878268
+      internalID: 1041856991
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "TopDownHouse_DoorsAndWindows \u2014 \u043A\u043E\u043F\u0438\u044F_85"
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 80
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1b412bcd2c1483a4eaed4014431f326d
+      internalID: 1562324301
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "TopDownHouse_DoorsAndWindows \u2014 \u043A\u043E\u043F\u0438\u044F_86"
+      rect:
+        serializedVersion: 2
+        x: 272
+        y: 80
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9dfcc39e677b8ca49a6e7483900cd97a
+      internalID: -1980471953
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "TopDownHouse_DoorsAndWindows \u2014 \u043A\u043E\u043F\u0438\u044F_87"
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 64
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fde88c0d4f582ef4eae3a69a63ff4bff
+      internalID: -1831651993
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "TopDownHouse_DoorsAndWindows \u2014 \u043A\u043E\u043F\u0438\u044F_88"
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 64
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4c4991147a0c7184988e37b311479f08
+      internalID: -2043517129
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "TopDownHouse_DoorsAndWindows \u2014 \u043A\u043E\u043F\u0438\u044F_89"
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 64
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a443aa3a910823145a770b1b7379bd4f
+      internalID: 1648734405
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "TopDownHouse_DoorsAndWindows \u2014 \u043A\u043E\u043F\u0438\u044F_90"
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 64
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6cdfdecab6b0b9f4183ddb274268240a
+      internalID: 1043694468
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "TopDownHouse_DoorsAndWindows \u2014 \u043A\u043E\u043F\u0438\u044F_91"
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 64
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5a249e02ac2d4f94d91a57929f277136
+      internalID: 909676403
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "TopDownHouse_DoorsAndWindows \u2014 \u043A\u043E\u043F\u0438\u044F_92"
+      rect:
+        serializedVersion: 2
+        x: 112
+        y: 64
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0ad22ef7530d60747a8c10efdd7b3796
+      internalID: -891440285
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "TopDownHouse_DoorsAndWindows \u2014 \u043A\u043E\u043F\u0438\u044F_93"
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 64
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: dc59519a342d05842af4dcce1e021339
+      internalID: -1496011551
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "TopDownHouse_DoorsAndWindows \u2014 \u043A\u043E\u043F\u0438\u044F_94"
+      rect:
+        serializedVersion: 2
+        x: 144
+        y: 64
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d285ff88cbca93b45a1233781e365327
+      internalID: 678116389
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "TopDownHouse_DoorsAndWindows \u2014 \u043A\u043E\u043F\u0438\u044F_95"
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 64
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e217f7258c24d8d42b4eac656cf7c055
+      internalID: 1462513122
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "TopDownHouse_DoorsAndWindows \u2014 \u043A\u043E\u043F\u0438\u044F_96"
+      rect:
+        serializedVersion: 2
+        x: 176
+        y: 64
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 48b8d3f877af18547a5561f81ae63b35
+      internalID: -1017499295
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "TopDownHouse_DoorsAndWindows \u2014 \u043A\u043E\u043F\u0438\u044F_97"
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 64
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4313a24468b53524b9c67993bf2e202d
+      internalID: -2036417578
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "TopDownHouse_DoorsAndWindows \u2014 \u043A\u043E\u043F\u0438\u044F_98"
+      rect:
+        serializedVersion: 2
+        x: 208
+        y: 64
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: be32f023ba76c584ba64e3d77ed4e8a0
+      internalID: 25168308
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "TopDownHouse_DoorsAndWindows \u2014 \u043A\u043E\u043F\u0438\u044F_99"
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 64
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: da1c1209dd26c214ba490805532fdd9f
+      internalID: 1593871062
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "TopDownHouse_DoorsAndWindows \u2014 \u043A\u043E\u043F\u0438\u044F_100"
+      rect:
+        serializedVersion: 2
+        x: 240
+        y: 64
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: dac8233bf2c884a4bb2772f3800d7ced
+      internalID: -2046314727
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "TopDownHouse_DoorsAndWindows \u2014 \u043A\u043E\u043F\u0438\u044F_101"
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 64
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2e1b8a99e426dd94099db0670606f6a8
+      internalID: 1991453892
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "TopDownHouse_DoorsAndWindows \u2014 \u043A\u043E\u043F\u0438\u044F_102"
+      rect:
+        serializedVersion: 2
+        x: 272
+        y: 64
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2a37bdde5a8208d48b3241427cd53669
+      internalID: 1547570280
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "TopDownHouse_DoorsAndWindows \u2014 \u043A\u043E\u043F\u0438\u044F_103"
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 48
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0807352c68eebf94086c0e08daaf38fb
+      internalID: -756358949
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "TopDownHouse_DoorsAndWindows \u2014 \u043A\u043E\u043F\u0438\u044F_104"
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 48
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f4d108742d354cf45a0349ad3db024a5
+      internalID: -243330037
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "TopDownHouse_DoorsAndWindows \u2014 \u043A\u043E\u043F\u0438\u044F_105"
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 48
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7cd8a7b5f66d8b84fb8066218eee7408
+      internalID: -1208713
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "TopDownHouse_DoorsAndWindows \u2014 \u043A\u043E\u043F\u0438\u044F_106"
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 48
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 81f448a7f049f284d991811ae2aeee69
+      internalID: 401312240
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "TopDownHouse_DoorsAndWindows \u2014 \u043A\u043E\u043F\u0438\u044F_107"
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 48
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 40b4859b08da16e429dad8676b58edae
+      internalID: 958509448
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "TopDownHouse_DoorsAndWindows \u2014 \u043A\u043E\u043F\u0438\u044F_108"
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 48
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 047dc3d7e34ba704683d3baa985ab3ae
+      internalID: -1908609815
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "TopDownHouse_DoorsAndWindows \u2014 \u043A\u043E\u043F\u0438\u044F_109"
+      rect:
+        serializedVersion: 2
+        x: 112
+        y: 48
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 54228cb763ae2f149b2c2cbeb41d1e35
+      internalID: 570398721
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "TopDownHouse_DoorsAndWindows \u2014 \u043A\u043E\u043F\u0438\u044F_110"
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 48
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a58ecf4e6da1ede49b32dff5c3dcfc40
+      internalID: 1412668373
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "TopDownHouse_DoorsAndWindows \u2014 \u043A\u043E\u043F\u0438\u044F_111"
+      rect:
+        serializedVersion: 2
+        x: 144
+        y: 48
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6e2d0a937c2e9fa4a9d765dd44d8a8e2
+      internalID: -1617949497
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "TopDownHouse_DoorsAndWindows \u2014 \u043A\u043E\u043F\u0438\u044F_112"
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 48
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 41cfbc7c9a5171240b1a99788d797f34
+      internalID: 1991028477
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "TopDownHouse_DoorsAndWindows \u2014 \u043A\u043E\u043F\u0438\u044F_113"
+      rect:
+        serializedVersion: 2
+        x: 176
+        y: 48
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7cd1973ef025310428b24a1abacc960d
+      internalID: 97266917
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "TopDownHouse_DoorsAndWindows \u2014 \u043A\u043E\u043F\u0438\u044F_114"
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 48
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 32d7fbd821fa5dd4287d47e614d0cf43
+      internalID: 709650934
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "TopDownHouse_DoorsAndWindows \u2014 \u043A\u043E\u043F\u0438\u044F_115"
+      rect:
+        serializedVersion: 2
+        x: 208
+        y: 48
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 06a431d4deaf6154399477bb2e0407da
+      internalID: 1726686608
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "TopDownHouse_DoorsAndWindows \u2014 \u043A\u043E\u043F\u0438\u044F_116"
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 48
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b020b99994044b042b23419c6966f137
+      internalID: -1326689126
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "TopDownHouse_DoorsAndWindows \u2014 \u043A\u043E\u043F\u0438\u044F_117"
+      rect:
+        serializedVersion: 2
+        x: 240
+        y: 48
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ad540354a292c6b44b82fd96ee44fec9
+      internalID: 1429046162
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "TopDownHouse_DoorsAndWindows \u2014 \u043A\u043E\u043F\u0438\u044F_118"
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 48
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0068ad3ac06c08b428b3899b3e050b04
+      internalID: 1122085733
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "TopDownHouse_DoorsAndWindows \u2014 \u043A\u043E\u043F\u0438\u044F_119"
+      rect:
+        serializedVersion: 2
+        x: 272
+        y: 48
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e81faa60c7d8268459efb1bc89988516
+      internalID: 869132147
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "TopDownHouse_DoorsAndWindows \u2014 \u043A\u043E\u043F\u0438\u044F_120"
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 32
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4b20ca4801ecf614cb7b0fa1824b8059
+      internalID: -516768496
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "TopDownHouse_DoorsAndWindows \u2014 \u043A\u043E\u043F\u0438\u044F_121"
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 32
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d97248b0bee99ee4d8b235a37ff8758c
+      internalID: 2070430924
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "TopDownHouse_DoorsAndWindows \u2014 \u043A\u043E\u043F\u0438\u044F_122"
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 32
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2c8dedaef0832ea4ba824d3448cf496e
+      internalID: -595692234
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "TopDownHouse_DoorsAndWindows \u2014 \u043A\u043E\u043F\u0438\u044F_123"
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 32
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c8eec98925f1c464ca97f82639fe6f97
+      internalID: -654555391
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "TopDownHouse_DoorsAndWindows \u2014 \u043A\u043E\u043F\u0438\u044F_124"
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 32
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 53b165b72141d0d4fa6ef74be59f4aa4
+      internalID: -640328298
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "TopDownHouse_DoorsAndWindows \u2014 \u043A\u043E\u043F\u0438\u044F_125"
+      rect:
+        serializedVersion: 2
+        x: 80
+        y: 32
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: febb9fa0449156f418e0db2eaf62897b
+      internalID: -1722849656
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "TopDownHouse_DoorsAndWindows \u2014 \u043A\u043E\u043F\u0438\u044F_126"
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 32
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8152fa44cda605c4b8900d97aaa20dd2
+      internalID: -1565434183
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "TopDownHouse_DoorsAndWindows \u2014 \u043A\u043E\u043F\u0438\u044F_127"
+      rect:
+        serializedVersion: 2
+        x: 112
+        y: 32
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 04379ff008e77fa4582b30b9f685c2c9
+      internalID: 1083545198
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "TopDownHouse_DoorsAndWindows \u2014 \u043A\u043E\u043F\u0438\u044F_128"
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 32
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0772c3b3cdb34834898a0b2cb72aa02b
+      internalID: 569130479
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "TopDownHouse_DoorsAndWindows \u2014 \u043A\u043E\u043F\u0438\u044F_129"
+      rect:
+        serializedVersion: 2
+        x: 144
+        y: 32
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e7fdb95337395384490935fbc84ac163
+      internalID: 1413734477
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "TopDownHouse_DoorsAndWindows \u2014 \u043A\u043E\u043F\u0438\u044F_130"
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 32
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 901eb149b6a7a834eaa7c7b646b5d82a
+      internalID: -931324692
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "TopDownHouse_DoorsAndWindows \u2014 \u043A\u043E\u043F\u0438\u044F_131"
+      rect:
+        serializedVersion: 2
+        x: 176
+        y: 32
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0054ea87fe8112e489a6d49d15fa5992
+      internalID: -1241236690
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "TopDownHouse_DoorsAndWindows \u2014 \u043A\u043E\u043F\u0438\u044F_132"
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 32
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0fd536c7c7c241246acd93b4039e2999
+      internalID: 1431923202
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "TopDownHouse_DoorsAndWindows \u2014 \u043A\u043E\u043F\u0438\u044F_133"
+      rect:
+        serializedVersion: 2
+        x: 208
+        y: 32
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2d83c2fd5ee39a54980444cb1402e559
+      internalID: -385270589
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "TopDownHouse_DoorsAndWindows \u2014 \u043A\u043E\u043F\u0438\u044F_134"
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 32
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 354fff1f9c62b4e42beaf715f024a70b
+      internalID: -845275701
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "TopDownHouse_DoorsAndWindows \u2014 \u043A\u043E\u043F\u0438\u044F_135"
+      rect:
+        serializedVersion: 2
+        x: 240
+        y: 32
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9904f51a4fed4b04db1608f2c30f3a1f
+      internalID: 2086134268
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "TopDownHouse_DoorsAndWindows \u2014 \u043A\u043E\u043F\u0438\u044F_136"
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 32
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 23755c141d7c4e1429a3a8e637e913b3
+      internalID: -112897318
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "TopDownHouse_DoorsAndWindows \u2014 \u043A\u043E\u043F\u0438\u044F_137"
+      rect:
+        serializedVersion: 2
+        x: 272
+        y: 32
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 70b533271fcc1d546a73f9afaa07ab66
+      internalID: 1248455966
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "TopDownHouse_DoorsAndWindows \u2014 \u043A\u043E\u043F\u0438\u044F_138"
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 16
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 046807d906bd20449804e49a1dd14777
+      internalID: -994317500
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "TopDownHouse_DoorsAndWindows \u2014 \u043A\u043E\u043F\u0438\u044F_139"
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 16
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4aef50bc3787de343a4f9e1d345e5093
+      internalID: -53567557
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "TopDownHouse_DoorsAndWindows \u2014 \u043A\u043E\u043F\u0438\u044F_140"
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 16
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fa96210c15fdf764fa4f7b2750eef411
+      internalID: -1978728604
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "TopDownHouse_DoorsAndWindows \u2014 \u043A\u043E\u043F\u0438\u044F_141"
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 16
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 63d78c388140e514e93d09926c977871
+      internalID: 195952630
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "TopDownHouse_DoorsAndWindows \u2014 \u043A\u043E\u043F\u0438\u044F_142"
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 16
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6d9b6b05f5415314fa68cacfa2934734
+      internalID: 2026664976
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "TopDownHouse_DoorsAndWindows \u2014 \u043A\u043E\u043F\u0438\u044F_143"
+      rect:
+        serializedVersion: 2
+        x: 80
+        y: 16
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 46eef25fc069a694e87ad3979b601572
+      internalID: 1829761927
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "TopDownHouse_DoorsAndWindows \u2014 \u043A\u043E\u043F\u0438\u044F_144"
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 16
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 652cdda03c3a12d4982ecf1e7829d229
+      internalID: -436584521
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "TopDownHouse_DoorsAndWindows \u2014 \u043A\u043E\u043F\u0438\u044F_145"
+      rect:
+        serializedVersion: 2
+        x: 112
+        y: 16
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f642fe4d914119e44af08814ec40d196
+      internalID: -449565808
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "TopDownHouse_DoorsAndWindows \u2014 \u043A\u043E\u043F\u0438\u044F_146"
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 16
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ddadf8f8b50124e47adc7b7e76025828
+      internalID: 927888862
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "TopDownHouse_DoorsAndWindows \u2014 \u043A\u043E\u043F\u0438\u044F_147"
+      rect:
+        serializedVersion: 2
+        x: 144
+        y: 16
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8b87923183d2f744d872768629c108ab
+      internalID: -284162917
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "TopDownHouse_DoorsAndWindows \u2014 \u043A\u043E\u043F\u0438\u044F_148"
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 16
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4d25ed521d12a9d4cb40c4209d069f0e
+      internalID: -1277289456
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "TopDownHouse_DoorsAndWindows \u2014 \u043A\u043E\u043F\u0438\u044F_149"
+      rect:
+        serializedVersion: 2
+        x: 176
+        y: 16
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 06de06d040f454b49a5d3932f18af7db
+      internalID: -2058122106
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "TopDownHouse_DoorsAndWindows \u2014 \u043A\u043E\u043F\u0438\u044F_150"
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 16
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 56616d902e6ab4945beb3958df70ceac
+      internalID: -1542287401
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "TopDownHouse_DoorsAndWindows \u2014 \u043A\u043E\u043F\u0438\u044F_151"
+      rect:
+        serializedVersion: 2
+        x: 208
+        y: 16
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1ef5c544f4b281e4abeffb22aaefb434
+      internalID: 1467718954
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "TopDownHouse_DoorsAndWindows \u2014 \u043A\u043E\u043F\u0438\u044F_152"
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 16
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8835a9eb9a166a54482e84c56a846491
+      internalID: -1579503725
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "TopDownHouse_DoorsAndWindows \u2014 \u043A\u043E\u043F\u0438\u044F_153"
+      rect:
+        serializedVersion: 2
+        x: 240
+        y: 16
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9fd166ca9f1bc654790e6277a0bad29b
+      internalID: -671610891
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "TopDownHouse_DoorsAndWindows \u2014 \u043A\u043E\u043F\u0438\u044F_154"
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 16
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c2b44ef85ed276d44bd7d3248621739d
+      internalID: 1565902997
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "TopDownHouse_DoorsAndWindows \u2014 \u043A\u043E\u043F\u0438\u044F_155"
+      rect:
+        serializedVersion: 2
+        x: 272
+        y: 16
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b04457840e2894c419162c18b1b86ad1
+      internalID: -164167023
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "TopDownHouse_DoorsAndWindows \u2014 \u043A\u043E\u043F\u0438\u044F_156"
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4073643cd53c56646b1ce826c71e6e76
+      internalID: -300456965
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "TopDownHouse_DoorsAndWindows \u2014 \u043A\u043E\u043F\u0438\u044F_157"
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 0
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e11619fee297a0b4d870eb8b573b49e7
+      internalID: 1203314612
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "TopDownHouse_DoorsAndWindows \u2014 \u043A\u043E\u043F\u0438\u044F_158"
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 0
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e404e9ac018a1fa41820d5514507cf82
+      internalID: -739543369
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "TopDownHouse_DoorsAndWindows \u2014 \u043A\u043E\u043F\u0438\u044F_159"
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 0
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3df94126a84c1644da6f9e31b2660aac
+      internalID: 771307023
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "TopDownHouse_DoorsAndWindows \u2014 \u043A\u043E\u043F\u0438\u044F_160"
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 0
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 96a97ecdc973dcb43a070769dc22e504
+      internalID: 791401043
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "TopDownHouse_DoorsAndWindows \u2014 \u043A\u043E\u043F\u0438\u044F_161"
+      rect:
+        serializedVersion: 2
+        x: 80
+        y: 0
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 213f0811fe0fe304fbca6be0589fd0c1
+      internalID: 618370531
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "TopDownHouse_DoorsAndWindows \u2014 \u043A\u043E\u043F\u0438\u044F_162"
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 0
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: dd73a772313d85c419f6f4b33ef3ce1e
+      internalID: 1664142068
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "TopDownHouse_DoorsAndWindows \u2014 \u043A\u043E\u043F\u0438\u044F_163"
+      rect:
+        serializedVersion: 2
+        x: 112
+        y: 0
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e5d8145c3b789eb44ac75c196aaff7b6
+      internalID: 1646243575
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "TopDownHouse_DoorsAndWindows \u2014 \u043A\u043E\u043F\u0438\u044F_164"
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 0
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7f0aaa3f32aabdd4bb770ed7b531a6d5
+      internalID: -40214836
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "TopDownHouse_DoorsAndWindows \u2014 \u043A\u043E\u043F\u0438\u044F_165"
+      rect:
+        serializedVersion: 2
+        x: 144
+        y: 0
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d69702e5f1cefb242871191d7b968ae7
+      internalID: -2134628005
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "TopDownHouse_DoorsAndWindows \u2014 \u043A\u043E\u043F\u0438\u044F_166"
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 0
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 00df70152394d77489abbb31bf6bf946
+      internalID: 1195941905
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "TopDownHouse_DoorsAndWindows \u2014 \u043A\u043E\u043F\u0438\u044F_167"
+      rect:
+        serializedVersion: 2
+        x: 176
+        y: 0
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 99e3fb4187808614e8e6ec0dcaf6b684
+      internalID: -499927801
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "TopDownHouse_DoorsAndWindows \u2014 \u043A\u043E\u043F\u0438\u044F_168"
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 0
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 36f471b68e6c6224a986dce9f9b0eda1
+      internalID: -318638214
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "TopDownHouse_DoorsAndWindows \u2014 \u043A\u043E\u043F\u0438\u044F_169"
+      rect:
+        serializedVersion: 2
+        x: 208
+        y: 0
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3aca1f4868b03464e8621d677ad15b35
+      internalID: 595410240
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "TopDownHouse_DoorsAndWindows \u2014 \u043A\u043E\u043F\u0438\u044F_170"
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 0
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4f88b78d413fc3f40b565570719f39a2
+      internalID: 1415338519
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "TopDownHouse_DoorsAndWindows \u2014 \u043A\u043E\u043F\u0438\u044F_171"
+      rect:
+        serializedVersion: 2
+        x: 240
+        y: 0
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 435f3d2837bf9164f83905e96d679329
+      internalID: 738585410
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "TopDownHouse_DoorsAndWindows \u2014 \u043A\u043E\u043F\u0438\u044F_172"
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 0
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 537977a0817012045a7e89b0f4a95558
+      internalID: -1502055873
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "TopDownHouse_DoorsAndWindows \u2014 \u043A\u043E\u043F\u0438\u044F_173"
+      rect:
+        serializedVersion: 2
+        x: 272
+        y: 0
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2b595a779c997e244be480b84a991e60
+      internalID: -1230753133
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: d8a1c7924b803634a8863f605b71705f
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":1.0,"y":1.0},"gridSpriteSize":{"x":16.0,"y":16.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":1,"keepEmptyRects":false,"isAlternate":false}'
+    nameFileIdTable:
+      "TopDownHouse_DoorsAndWindows \u2014 \u043A\u043E\u043F\u0438\u044F_0": -264555929484895453
+      "TopDownHouse_DoorsAndWindows \u2014 \u043A\u043E\u043F\u0438\u044F_1": -5453342344496737271
+      "TopDownHouse_DoorsAndWindows \u2014 \u043A\u043E\u043F\u0438\u044F_10": 306012738041392181
+      "TopDownHouse_DoorsAndWindows \u2014 \u043A\u043E\u043F\u0438\u044F_100": -2046314727
+      "TopDownHouse_DoorsAndWindows \u2014 \u043A\u043E\u043F\u0438\u044F_101": 1991453892
+      "TopDownHouse_DoorsAndWindows \u2014 \u043A\u043E\u043F\u0438\u044F_102": 1547570280
+      "TopDownHouse_DoorsAndWindows \u2014 \u043A\u043E\u043F\u0438\u044F_103": -756358949
+      "TopDownHouse_DoorsAndWindows \u2014 \u043A\u043E\u043F\u0438\u044F_104": -243330037
+      "TopDownHouse_DoorsAndWindows \u2014 \u043A\u043E\u043F\u0438\u044F_105": -1208713
+      "TopDownHouse_DoorsAndWindows \u2014 \u043A\u043E\u043F\u0438\u044F_106": 401312240
+      "TopDownHouse_DoorsAndWindows \u2014 \u043A\u043E\u043F\u0438\u044F_107": 958509448
+      "TopDownHouse_DoorsAndWindows \u2014 \u043A\u043E\u043F\u0438\u044F_108": -1908609815
+      "TopDownHouse_DoorsAndWindows \u2014 \u043A\u043E\u043F\u0438\u044F_109": 570398721
+      "TopDownHouse_DoorsAndWindows \u2014 \u043A\u043E\u043F\u0438\u044F_11": 5163638606400697778
+      "TopDownHouse_DoorsAndWindows \u2014 \u043A\u043E\u043F\u0438\u044F_110": 1412668373
+      "TopDownHouse_DoorsAndWindows \u2014 \u043A\u043E\u043F\u0438\u044F_111": -1617949497
+      "TopDownHouse_DoorsAndWindows \u2014 \u043A\u043E\u043F\u0438\u044F_112": 1991028477
+      "TopDownHouse_DoorsAndWindows \u2014 \u043A\u043E\u043F\u0438\u044F_113": 97266917
+      "TopDownHouse_DoorsAndWindows \u2014 \u043A\u043E\u043F\u0438\u044F_114": 709650934
+      "TopDownHouse_DoorsAndWindows \u2014 \u043A\u043E\u043F\u0438\u044F_115": 1726686608
+      "TopDownHouse_DoorsAndWindows \u2014 \u043A\u043E\u043F\u0438\u044F_116": -1326689126
+      "TopDownHouse_DoorsAndWindows \u2014 \u043A\u043E\u043F\u0438\u044F_117": 1429046162
+      "TopDownHouse_DoorsAndWindows \u2014 \u043A\u043E\u043F\u0438\u044F_118": 1122085733
+      "TopDownHouse_DoorsAndWindows \u2014 \u043A\u043E\u043F\u0438\u044F_119": 869132147
+      "TopDownHouse_DoorsAndWindows \u2014 \u043A\u043E\u043F\u0438\u044F_12": 1412401855383010501
+      "TopDownHouse_DoorsAndWindows \u2014 \u043A\u043E\u043F\u0438\u044F_120": -516768496
+      "TopDownHouse_DoorsAndWindows \u2014 \u043A\u043E\u043F\u0438\u044F_121": 2070430924
+      "TopDownHouse_DoorsAndWindows \u2014 \u043A\u043E\u043F\u0438\u044F_122": -595692234
+      "TopDownHouse_DoorsAndWindows \u2014 \u043A\u043E\u043F\u0438\u044F_123": -654555391
+      "TopDownHouse_DoorsAndWindows \u2014 \u043A\u043E\u043F\u0438\u044F_124": -640328298
+      "TopDownHouse_DoorsAndWindows \u2014 \u043A\u043E\u043F\u0438\u044F_125": -1722849656
+      "TopDownHouse_DoorsAndWindows \u2014 \u043A\u043E\u043F\u0438\u044F_126": -1565434183
+      "TopDownHouse_DoorsAndWindows \u2014 \u043A\u043E\u043F\u0438\u044F_127": 1083545198
+      "TopDownHouse_DoorsAndWindows \u2014 \u043A\u043E\u043F\u0438\u044F_128": 569130479
+      "TopDownHouse_DoorsAndWindows \u2014 \u043A\u043E\u043F\u0438\u044F_129": 1413734477
+      "TopDownHouse_DoorsAndWindows \u2014 \u043A\u043E\u043F\u0438\u044F_13": 7706617467449455099
+      "TopDownHouse_DoorsAndWindows \u2014 \u043A\u043E\u043F\u0438\u044F_130": -931324692
+      "TopDownHouse_DoorsAndWindows \u2014 \u043A\u043E\u043F\u0438\u044F_131": -1241236690
+      "TopDownHouse_DoorsAndWindows \u2014 \u043A\u043E\u043F\u0438\u044F_132": 1431923202
+      "TopDownHouse_DoorsAndWindows \u2014 \u043A\u043E\u043F\u0438\u044F_133": -385270589
+      "TopDownHouse_DoorsAndWindows \u2014 \u043A\u043E\u043F\u0438\u044F_134": -845275701
+      "TopDownHouse_DoorsAndWindows \u2014 \u043A\u043E\u043F\u0438\u044F_135": 2086134268
+      "TopDownHouse_DoorsAndWindows \u2014 \u043A\u043E\u043F\u0438\u044F_136": -112897318
+      "TopDownHouse_DoorsAndWindows \u2014 \u043A\u043E\u043F\u0438\u044F_137": 1248455966
+      "TopDownHouse_DoorsAndWindows \u2014 \u043A\u043E\u043F\u0438\u044F_138": -994317500
+      "TopDownHouse_DoorsAndWindows \u2014 \u043A\u043E\u043F\u0438\u044F_139": -53567557
+      "TopDownHouse_DoorsAndWindows \u2014 \u043A\u043E\u043F\u0438\u044F_14": 4388520072115213052
+      "TopDownHouse_DoorsAndWindows \u2014 \u043A\u043E\u043F\u0438\u044F_140": -1978728604
+      "TopDownHouse_DoorsAndWindows \u2014 \u043A\u043E\u043F\u0438\u044F_141": 195952630
+      "TopDownHouse_DoorsAndWindows \u2014 \u043A\u043E\u043F\u0438\u044F_142": 2026664976
+      "TopDownHouse_DoorsAndWindows \u2014 \u043A\u043E\u043F\u0438\u044F_143": 1829761927
+      "TopDownHouse_DoorsAndWindows \u2014 \u043A\u043E\u043F\u0438\u044F_144": -436584521
+      "TopDownHouse_DoorsAndWindows \u2014 \u043A\u043E\u043F\u0438\u044F_145": -449565808
+      "TopDownHouse_DoorsAndWindows \u2014 \u043A\u043E\u043F\u0438\u044F_146": 927888862
+      "TopDownHouse_DoorsAndWindows \u2014 \u043A\u043E\u043F\u0438\u044F_147": -284162917
+      "TopDownHouse_DoorsAndWindows \u2014 \u043A\u043E\u043F\u0438\u044F_148": -1277289456
+      "TopDownHouse_DoorsAndWindows \u2014 \u043A\u043E\u043F\u0438\u044F_149": -2058122106
+      "TopDownHouse_DoorsAndWindows \u2014 \u043A\u043E\u043F\u0438\u044F_15": -8926918299250712561
+      "TopDownHouse_DoorsAndWindows \u2014 \u043A\u043E\u043F\u0438\u044F_150": -1542287401
+      "TopDownHouse_DoorsAndWindows \u2014 \u043A\u043E\u043F\u0438\u044F_151": 1467718954
+      "TopDownHouse_DoorsAndWindows \u2014 \u043A\u043E\u043F\u0438\u044F_152": -1579503725
+      "TopDownHouse_DoorsAndWindows \u2014 \u043A\u043E\u043F\u0438\u044F_153": -671610891
+      "TopDownHouse_DoorsAndWindows \u2014 \u043A\u043E\u043F\u0438\u044F_154": 1565902997
+      "TopDownHouse_DoorsAndWindows \u2014 \u043A\u043E\u043F\u0438\u044F_155": -164167023
+      "TopDownHouse_DoorsAndWindows \u2014 \u043A\u043E\u043F\u0438\u044F_156": -300456965
+      "TopDownHouse_DoorsAndWindows \u2014 \u043A\u043E\u043F\u0438\u044F_157": 1203314612
+      "TopDownHouse_DoorsAndWindows \u2014 \u043A\u043E\u043F\u0438\u044F_158": -739543369
+      "TopDownHouse_DoorsAndWindows \u2014 \u043A\u043E\u043F\u0438\u044F_159": 771307023
+      "TopDownHouse_DoorsAndWindows \u2014 \u043A\u043E\u043F\u0438\u044F_16": 2122854821352907158
+      "TopDownHouse_DoorsAndWindows \u2014 \u043A\u043E\u043F\u0438\u044F_160": 791401043
+      "TopDownHouse_DoorsAndWindows \u2014 \u043A\u043E\u043F\u0438\u044F_161": 618370531
+      "TopDownHouse_DoorsAndWindows \u2014 \u043A\u043E\u043F\u0438\u044F_162": 1664142068
+      "TopDownHouse_DoorsAndWindows \u2014 \u043A\u043E\u043F\u0438\u044F_163": 1646243575
+      "TopDownHouse_DoorsAndWindows \u2014 \u043A\u043E\u043F\u0438\u044F_164": -40214836
+      "TopDownHouse_DoorsAndWindows \u2014 \u043A\u043E\u043F\u0438\u044F_165": -2134628005
+      "TopDownHouse_DoorsAndWindows \u2014 \u043A\u043E\u043F\u0438\u044F_166": 1195941905
+      "TopDownHouse_DoorsAndWindows \u2014 \u043A\u043E\u043F\u0438\u044F_167": -499927801
+      "TopDownHouse_DoorsAndWindows \u2014 \u043A\u043E\u043F\u0438\u044F_168": -318638214
+      "TopDownHouse_DoorsAndWindows \u2014 \u043A\u043E\u043F\u0438\u044F_169": 595410240
+      "TopDownHouse_DoorsAndWindows \u2014 \u043A\u043E\u043F\u0438\u044F_17": -2227717963659767661
+      "TopDownHouse_DoorsAndWindows \u2014 \u043A\u043E\u043F\u0438\u044F_170": 1415338519
+      "TopDownHouse_DoorsAndWindows \u2014 \u043A\u043E\u043F\u0438\u044F_171": 738585410
+      "TopDownHouse_DoorsAndWindows \u2014 \u043A\u043E\u043F\u0438\u044F_172": -1502055873
+      "TopDownHouse_DoorsAndWindows \u2014 \u043A\u043E\u043F\u0438\u044F_173": -1230753133
+      "TopDownHouse_DoorsAndWindows \u2014 \u043A\u043E\u043F\u0438\u044F_18": -2643776767786327434
+      "TopDownHouse_DoorsAndWindows \u2014 \u043A\u043E\u043F\u0438\u044F_19": -5705779355810669603
+      "TopDownHouse_DoorsAndWindows \u2014 \u043A\u043E\u043F\u0438\u044F_2": -1492356567618771002
+      "TopDownHouse_DoorsAndWindows \u2014 \u043A\u043E\u043F\u0438\u044F_20": -1712258919415841189
+      "TopDownHouse_DoorsAndWindows \u2014 \u043A\u043E\u043F\u0438\u044F_21": -3369771105506975573
+      "TopDownHouse_DoorsAndWindows \u2014 \u043A\u043E\u043F\u0438\u044F_22": 5659093517642169625
+      "TopDownHouse_DoorsAndWindows \u2014 \u043A\u043E\u043F\u0438\u044F_23": -4772900394316579119
+      "TopDownHouse_DoorsAndWindows \u2014 \u043A\u043E\u043F\u0438\u044F_24": -704161065396842607
+      "TopDownHouse_DoorsAndWindows \u2014 \u043A\u043E\u043F\u0438\u044F_25": 5730704885665433593
+      "TopDownHouse_DoorsAndWindows \u2014 \u043A\u043E\u043F\u0438\u044F_26": -155818518
+      "TopDownHouse_DoorsAndWindows \u2014 \u043A\u043E\u043F\u0438\u044F_27": -1279213684
+      "TopDownHouse_DoorsAndWindows \u2014 \u043A\u043E\u043F\u0438\u044F_28": -1034900420
+      "TopDownHouse_DoorsAndWindows \u2014 \u043A\u043E\u043F\u0438\u044F_29": -2077036392
+      "TopDownHouse_DoorsAndWindows \u2014 \u043A\u043E\u043F\u0438\u044F_3": -299284828765107191
+      "TopDownHouse_DoorsAndWindows \u2014 \u043A\u043E\u043F\u0438\u044F_30": -1173211504
+      "TopDownHouse_DoorsAndWindows \u2014 \u043A\u043E\u043F\u0438\u044F_31": 1487551685
+      "TopDownHouse_DoorsAndWindows \u2014 \u043A\u043E\u043F\u0438\u044F_32": -1001965467
+      "TopDownHouse_DoorsAndWindows \u2014 \u043A\u043E\u043F\u0438\u044F_33": 1914966485
+      "TopDownHouse_DoorsAndWindows \u2014 \u043A\u043E\u043F\u0438\u044F_34": -1064400937
+      "TopDownHouse_DoorsAndWindows \u2014 \u043A\u043E\u043F\u0438\u044F_35": -1100399164
+      "TopDownHouse_DoorsAndWindows \u2014 \u043A\u043E\u043F\u0438\u044F_36": 2021351524
+      "TopDownHouse_DoorsAndWindows \u2014 \u043A\u043E\u043F\u0438\u044F_37": -1639344631
+      "TopDownHouse_DoorsAndWindows \u2014 \u043A\u043E\u043F\u0438\u044F_38": -1747056338
+      "TopDownHouse_DoorsAndWindows \u2014 \u043A\u043E\u043F\u0438\u044F_39": 731013189
+      "TopDownHouse_DoorsAndWindows \u2014 \u043A\u043E\u043F\u0438\u044F_4": 6110580421731790429
+      "TopDownHouse_DoorsAndWindows \u2014 \u043A\u043E\u043F\u0438\u044F_40": 1873903621
+      "TopDownHouse_DoorsAndWindows \u2014 \u043A\u043E\u043F\u0438\u044F_41": -892766370
+      "TopDownHouse_DoorsAndWindows \u2014 \u043A\u043E\u043F\u0438\u044F_42": -997266991
+      "TopDownHouse_DoorsAndWindows \u2014 \u043A\u043E\u043F\u0438\u044F_43": -246847564
+      "TopDownHouse_DoorsAndWindows \u2014 \u043A\u043E\u043F\u0438\u044F_44": -253805842
+      "TopDownHouse_DoorsAndWindows \u2014 \u043A\u043E\u043F\u0438\u044F_45": -108043434
+      "TopDownHouse_DoorsAndWindows \u2014 \u043A\u043E\u043F\u0438\u044F_46": 74851681
+      "TopDownHouse_DoorsAndWindows \u2014 \u043A\u043E\u043F\u0438\u044F_47": -601716044
+      "TopDownHouse_DoorsAndWindows \u2014 \u043A\u043E\u043F\u0438\u044F_48": -1489920213
+      "TopDownHouse_DoorsAndWindows \u2014 \u043A\u043E\u043F\u0438\u044F_49": 1402670941
+      "TopDownHouse_DoorsAndWindows \u2014 \u043A\u043E\u043F\u0438\u044F_5": 339269287983682730
+      "TopDownHouse_DoorsAndWindows \u2014 \u043A\u043E\u043F\u0438\u044F_50": 953030435
+      "TopDownHouse_DoorsAndWindows \u2014 \u043A\u043E\u043F\u0438\u044F_51": 1207078638
+      "TopDownHouse_DoorsAndWindows \u2014 \u043A\u043E\u043F\u0438\u044F_52": 974523086
+      "TopDownHouse_DoorsAndWindows \u2014 \u043A\u043E\u043F\u0438\u044F_53": 914847072
+      "TopDownHouse_DoorsAndWindows \u2014 \u043A\u043E\u043F\u0438\u044F_54": 1732550606
+      "TopDownHouse_DoorsAndWindows \u2014 \u043A\u043E\u043F\u0438\u044F_55": 359424154
+      "TopDownHouse_DoorsAndWindows \u2014 \u043A\u043E\u043F\u0438\u044F_56": -361991433
+      "TopDownHouse_DoorsAndWindows \u2014 \u043A\u043E\u043F\u0438\u044F_57": 1929410208
+      "TopDownHouse_DoorsAndWindows \u2014 \u043A\u043E\u043F\u0438\u044F_58": -1489057981
+      "TopDownHouse_DoorsAndWindows \u2014 \u043A\u043E\u043F\u0438\u044F_59": -536187837
+      "TopDownHouse_DoorsAndWindows \u2014 \u043A\u043E\u043F\u0438\u044F_6": -4764709013503150020
+      "TopDownHouse_DoorsAndWindows \u2014 \u043A\u043E\u043F\u0438\u044F_60": 590658166
+      "TopDownHouse_DoorsAndWindows \u2014 \u043A\u043E\u043F\u0438\u044F_61": 226999641
+      "TopDownHouse_DoorsAndWindows \u2014 \u043A\u043E\u043F\u0438\u044F_62": 868595292
+      "TopDownHouse_DoorsAndWindows \u2014 \u043A\u043E\u043F\u0438\u044F_63": -1456323453
+      "TopDownHouse_DoorsAndWindows \u2014 \u043A\u043E\u043F\u0438\u044F_64": -1792267950
+      "TopDownHouse_DoorsAndWindows \u2014 \u043A\u043E\u043F\u0438\u044F_65": 1325766674
+      "TopDownHouse_DoorsAndWindows \u2014 \u043A\u043E\u043F\u0438\u044F_66": -36043442
+      "TopDownHouse_DoorsAndWindows \u2014 \u043A\u043E\u043F\u0438\u044F_67": 190021854
+      "TopDownHouse_DoorsAndWindows \u2014 \u043A\u043E\u043F\u0438\u044F_68": -383814214
+      "TopDownHouse_DoorsAndWindows \u2014 \u043A\u043E\u043F\u0438\u044F_69": 765270892
+      "TopDownHouse_DoorsAndWindows \u2014 \u043A\u043E\u043F\u0438\u044F_7": -4648766210445323473
+      "TopDownHouse_DoorsAndWindows \u2014 \u043A\u043E\u043F\u0438\u044F_70": -721673037
+      "TopDownHouse_DoorsAndWindows \u2014 \u043A\u043E\u043F\u0438\u044F_71": 1446627599
+      "TopDownHouse_DoorsAndWindows \u2014 \u043A\u043E\u043F\u0438\u044F_72": 233579064
+      "TopDownHouse_DoorsAndWindows \u2014 \u043A\u043E\u043F\u0438\u044F_73": 1890329607
+      "TopDownHouse_DoorsAndWindows \u2014 \u043A\u043E\u043F\u0438\u044F_74": 1419241200
+      "TopDownHouse_DoorsAndWindows \u2014 \u043A\u043E\u043F\u0438\u044F_75": 85420030
+      "TopDownHouse_DoorsAndWindows \u2014 \u043A\u043E\u043F\u0438\u044F_76": -483593227
+      "TopDownHouse_DoorsAndWindows \u2014 \u043A\u043E\u043F\u0438\u044F_77": 1255186714
+      "TopDownHouse_DoorsAndWindows \u2014 \u043A\u043E\u043F\u0438\u044F_78": -1581526055
+      "TopDownHouse_DoorsAndWindows \u2014 \u043A\u043E\u043F\u0438\u044F_79": -1434950508
+      "TopDownHouse_DoorsAndWindows \u2014 \u043A\u043E\u043F\u0438\u044F_8": 5589624838170138703
+      "TopDownHouse_DoorsAndWindows \u2014 \u043A\u043E\u043F\u0438\u044F_80": -134869823
+      "TopDownHouse_DoorsAndWindows \u2014 \u043A\u043E\u043F\u0438\u044F_81": 5283375
+      "TopDownHouse_DoorsAndWindows \u2014 \u043A\u043E\u043F\u0438\u044F_82": -915776996
+      "TopDownHouse_DoorsAndWindows \u2014 \u043A\u043E\u043F\u0438\u044F_83": 130083149
+      "TopDownHouse_DoorsAndWindows \u2014 \u043A\u043E\u043F\u0438\u044F_84": 1041856991
+      "TopDownHouse_DoorsAndWindows \u2014 \u043A\u043E\u043F\u0438\u044F_85": 1562324301
+      "TopDownHouse_DoorsAndWindows \u2014 \u043A\u043E\u043F\u0438\u044F_86": -1980471953
+      "TopDownHouse_DoorsAndWindows \u2014 \u043A\u043E\u043F\u0438\u044F_87": -1831651993
+      "TopDownHouse_DoorsAndWindows \u2014 \u043A\u043E\u043F\u0438\u044F_88": -2043517129
+      "TopDownHouse_DoorsAndWindows \u2014 \u043A\u043E\u043F\u0438\u044F_89": 1648734405
+      "TopDownHouse_DoorsAndWindows \u2014 \u043A\u043E\u043F\u0438\u044F_9": 3679030862439170546
+      "TopDownHouse_DoorsAndWindows \u2014 \u043A\u043E\u043F\u0438\u044F_90": 1043694468
+      "TopDownHouse_DoorsAndWindows \u2014 \u043A\u043E\u043F\u0438\u044F_91": 909676403
+      "TopDownHouse_DoorsAndWindows \u2014 \u043A\u043E\u043F\u0438\u044F_92": -891440285
+      "TopDownHouse_DoorsAndWindows \u2014 \u043A\u043E\u043F\u0438\u044F_93": -1496011551
+      "TopDownHouse_DoorsAndWindows \u2014 \u043A\u043E\u043F\u0438\u044F_94": 678116389
+      "TopDownHouse_DoorsAndWindows \u2014 \u043A\u043E\u043F\u0438\u044F_95": 1462513122
+      "TopDownHouse_DoorsAndWindows \u2014 \u043A\u043E\u043F\u0438\u044F_96": -1017499295
+      "TopDownHouse_DoorsAndWindows \u2014 \u043A\u043E\u043F\u0438\u044F_97": -2036417578
+      "TopDownHouse_DoorsAndWindows \u2014 \u043A\u043E\u043F\u0438\u044F_98": 25168308
+      "TopDownHouse_DoorsAndWindows \u2014 \u043A\u043E\u043F\u0438\u044F_99": 1593871062
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

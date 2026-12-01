@@ -1,0 +1,1044 @@
+fileFormatVersion: 2
+guid: a93144546c6f7374aa39c629d91e36d0
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -8292403034814192043
+    second: "TopDownHouse_FurnitureState1 \u2014 \u043A\u043E\u043F\u0438\u044F_0"
+  - first:
+      213: -3557711518511573835
+    second: "TopDownHouse_FurnitureState1 \u2014 \u043A\u043E\u043F\u0438\u044F_1"
+  - first:
+      213: 1377068899945345293
+    second: "TopDownHouse_FurnitureState1 \u2014 \u043A\u043E\u043F\u0438\u044F_2"
+  - first:
+      213: 6186663943449826317
+    second: "TopDownHouse_FurnitureState1 \u2014 \u043A\u043E\u043F\u0438\u044F_3"
+  - first:
+      213: -3680169150188147956
+    second: "TopDownHouse_FurnitureState1 \u2014 \u043A\u043E\u043F\u0438\u044F_4"
+  - first:
+      213: 7108202587353892847
+    second: "TopDownHouse_FurnitureState1 \u2014 \u043A\u043E\u043F\u0438\u044F_5"
+  - first:
+      213: 771194942847120618
+    second: "TopDownHouse_FurnitureState1 \u2014 \u043A\u043E\u043F\u0438\u044F_6"
+  - first:
+      213: 7119569195950086147
+    second: "TopDownHouse_FurnitureState1 \u2014 \u043A\u043E\u043F\u0438\u044F_7"
+  - first:
+      213: 5479456697080567030
+    second: "TopDownHouse_FurnitureState1 \u2014 \u043A\u043E\u043F\u0438\u044F_8"
+  - first:
+      213: -5923328372217534937
+    second: "TopDownHouse_FurnitureState1 \u2014 \u043A\u043E\u043F\u0438\u044F_9"
+  - first:
+      213: -8694523295127566216
+    second: "TopDownHouse_FurnitureState1 \u2014 \u043A\u043E\u043F\u0438\u044F_10"
+  - first:
+      213: 3852837265244731751
+    second: "TopDownHouse_FurnitureState1 \u2014 \u043A\u043E\u043F\u0438\u044F_11"
+  - first:
+      213: 7650224113739476627
+    second: "TopDownHouse_FurnitureState1 \u2014 \u043A\u043E\u043F\u0438\u044F_12"
+  - first:
+      213: 3199117524813389386
+    second: "TopDownHouse_FurnitureState1 \u2014 \u043A\u043E\u043F\u0438\u044F_13"
+  - first:
+      213: -8063942218917974943
+    second: "TopDownHouse_FurnitureState1 \u2014 \u043A\u043E\u043F\u0438\u044F_14"
+  - first:
+      213: 8277212276609249633
+    second: "TopDownHouse_FurnitureState1 \u2014 \u043A\u043E\u043F\u0438\u044F_15"
+  - first:
+      213: 2473562217866392877
+    second: "TopDownHouse_FurnitureState1 \u2014 \u043A\u043E\u043F\u0438\u044F_16"
+  - first:
+      213: 3468627032806607907
+    second: "TopDownHouse_FurnitureState1 \u2014 \u043A\u043E\u043F\u0438\u044F_17"
+  - first:
+      213: -629901153860801646
+    second: "TopDownHouse_FurnitureState1 \u2014 \u043A\u043E\u043F\u0438\u044F_18"
+  - first:
+      213: 3285005489110318829
+    second: "TopDownHouse_FurnitureState1 \u2014 \u043A\u043E\u043F\u0438\u044F_19"
+  - first:
+      213: -722981727864665799
+    second: "TopDownHouse_FurnitureState1 \u2014 \u043A\u043E\u043F\u0438\u044F_20"
+  - first:
+      213: -4616666341031148755
+    second: "TopDownHouse_FurnitureState1 \u2014 \u043A\u043E\u043F\u0438\u044F_21"
+  - first:
+      213: -3878717446892868980
+    second: "TopDownHouse_FurnitureState1 \u2014 \u043A\u043E\u043F\u0438\u044F_22"
+  - first:
+      213: -2459556277863431084
+    second: "TopDownHouse_FurnitureState1 \u2014 \u043A\u043E\u043F\u0438\u044F_23"
+  - first:
+      213: 5198787721141103826
+    second: "TopDownHouse_FurnitureState1 \u2014 \u043A\u043E\u043F\u0438\u044F_24"
+  - first:
+      213: -7879817480349337916
+    second: "TopDownHouse_FurnitureState1 \u2014 \u043A\u043E\u043F\u0438\u044F_25"
+  - first:
+      213: -1477250457857879736
+    second: "TopDownHouse_FurnitureState1 \u2014 \u043A\u043E\u043F\u0438\u044F_26"
+  - first:
+      213: -2370140925742388168
+    second: "TopDownHouse_FurnitureState1 \u2014 \u043A\u043E\u043F\u0438\u044F_27"
+  - first:
+      213: 4801516084079161484
+    second: "TopDownHouse_FurnitureState1 \u2014 \u043A\u043E\u043F\u0438\u044F_28"
+  - first:
+      213: -6303193735282555245
+    second: "TopDownHouse_FurnitureState1 \u2014 \u043A\u043E\u043F\u0438\u044F_29"
+  - first:
+      213: -6829373820594678300
+    second: "TopDownHouse_FurnitureState1 \u2014 \u043A\u043E\u043F\u0438\u044F_30"
+  - first:
+      213: 4820344314485176043
+    second: "TopDownHouse_FurnitureState1 \u2014 \u043A\u043E\u043F\u0438\u044F_31"
+  - first:
+      213: -968270010113824436
+    second: "TopDownHouse_FurnitureState1 \u2014 \u043A\u043E\u043F\u0438\u044F_32"
+  - first:
+      213: -3828006074677322330
+    second: "TopDownHouse_FurnitureState1 \u2014 \u043A\u043E\u043F\u0438\u044F_33"
+  - first:
+      213: 1601255414118631897
+    second: "TopDownHouse_FurnitureState1 \u2014 \u043A\u043E\u043F\u0438\u044F_34"
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 16
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: "TopDownHouse_FurnitureState1 \u2014 \u043A\u043E\u043F\u0438\u044F_0"
+      rect:
+        serializedVersion: 2
+        x: 6
+        y: 260
+        width: 20
+        height: 23
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5566787ff577bec80800000000000000
+      internalID: -8292403034814192043
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "TopDownHouse_FurnitureState1 \u2014 \u043A\u043E\u043F\u0438\u044F_1"
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 258
+        width: 13
+        height: 27
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5b45dc5393870aec0800000000000000
+      internalID: -3557711518511573835
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "TopDownHouse_FurnitureState1 \u2014 \u043A\u043E\u043F\u0438\u044F_2"
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 258
+        width: 29
+        height: 25
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d01fa745ed45c1310800000000000000
+      internalID: 1377068899945345293
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "TopDownHouse_FurnitureState1 \u2014 \u043A\u043E\u043F\u0438\u044F_3"
+      rect:
+        serializedVersion: 2
+        x: 81
+        y: 257
+        width: 14
+        height: 27
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d045b0604127bd550800000000000000
+      internalID: 6186663943449826317
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "TopDownHouse_FurnitureState1 \u2014 \u043A\u043E\u043F\u0438\u044F_4"
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 256
+        width: 15
+        height: 28
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c0b2fa108a96decc0800000000000000
+      internalID: -3680169150188147956
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "TopDownHouse_FurnitureState1 \u2014 \u043A\u043E\u043F\u0438\u044F_5"
+      rect:
+        serializedVersion: 2
+        x: 113
+        y: 257
+        width: 14
+        height: 21
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fe7cdb2a79865a260800000000000000
+      internalID: 7108202587353892847
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "TopDownHouse_FurnitureState1 \u2014 \u043A\u043E\u043F\u0438\u044F_6"
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 256
+        width: 31
+        height: 28
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ae4fafce6b5d3ba00800000000000000
+      internalID: 771194942847120618
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "TopDownHouse_FurnitureState1 \u2014 \u043A\u043E\u043F\u0438\u044F_7"
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 257
+        width: 32
+        height: 29
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3081b6e667acdc260800000000000000
+      internalID: 7119569195950086147
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "TopDownHouse_FurnitureState1 \u2014 \u043A\u043E\u043F\u0438\u044F_8"
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 256
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6f45f97a5d0fa0c40800000000000000
+      internalID: 5479456697080567030
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "TopDownHouse_FurnitureState1 \u2014 \u043A\u043E\u043F\u0438\u044F_9"
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 226
+        width: 46
+        height: 30
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7262bf58a3c1ccda0800000000000000
+      internalID: -5923328372217534937
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "TopDownHouse_FurnitureState1 \u2014 \u043A\u043E\u043F\u0438\u044F_10"
+      rect:
+        serializedVersion: 2
+        x: 49
+        y: 225
+        width: 30
+        height: 28
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 878009ee029d65780800000000000000
+      internalID: -8694523295127566216
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "TopDownHouse_FurnitureState1 \u2014 \u043A\u043E\u043F\u0438\u044F_11"
+      rect:
+        serializedVersion: 2
+        x: 84
+        y: 225
+        width: 24
+        height: 19
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 769bc4c5417087530800000000000000
+      internalID: 3852837265244731751
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "TopDownHouse_FurnitureState1 \u2014 \u043A\u043E\u043F\u0438\u044F_12"
+      rect:
+        serializedVersion: 2
+        x: 113
+        y: 224
+        width: 46
+        height: 31
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 39ea19f7c4e0b2a60800000000000000
+      internalID: 7650224113739476627
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "TopDownHouse_FurnitureState1 \u2014 \u043A\u043E\u043F\u0438\u044F_13"
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 178
+        width: 30
+        height: 46
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a4e9a3d607c856c20800000000000000
+      internalID: 3199117524813389386
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "TopDownHouse_FurnitureState1 \u2014 \u043A\u043E\u043F\u0438\u044F_14"
+      rect:
+        serializedVersion: 2
+        x: 33
+        y: 177
+        width: 46
+        height: 47
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 16c6e18c64f171090800000000000000
+      internalID: -8063942218917974943
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "TopDownHouse_FurnitureState1 \u2014 \u043A\u043E\u043F\u0438\u044F_15"
+      rect:
+        serializedVersion: 2
+        x: 70
+        y: 130
+        width: 22
+        height: 45
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 161fbc506b09ed270800000000000000
+      internalID: 8277212276609249633
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "TopDownHouse_FurnitureState1 \u2014 \u043A\u043E\u043F\u0438\u044F_16"
+      rect:
+        serializedVersion: 2
+        x: 97
+        y: 177
+        width: 46
+        height: 45
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d25f0cd4bbbd35220800000000000000
+      internalID: 2473562217866392877
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "TopDownHouse_FurnitureState1 \u2014 \u043A\u043E\u043F\u0438\u044F_17"
+      rect:
+        serializedVersion: 2
+        x: 144
+        y: 176
+        width: 16
+        height: 48
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 32c41c4a8e9032030800000000000000
+      internalID: 3468627032806607907
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "TopDownHouse_FurnitureState1 \u2014 \u043A\u043E\u043F\u0438\u044F_18"
+      rect:
+        serializedVersion: 2
+        x: 4
+        y: 136
+        width: 25
+        height: 35
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 29ba488ec342247f0800000000000000
+      internalID: -629901153860801646
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "TopDownHouse_FurnitureState1 \u2014 \u043A\u043E\u043F\u0438\u044F_19"
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 133
+        width: 16
+        height: 41
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: deef0af661fa69d20800000000000000
+      internalID: 3285005489110318829
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "TopDownHouse_FurnitureState1 \u2014 \u043A\u043E\u043F\u0438\u044F_20"
+      rect:
+        serializedVersion: 2
+        x: 49
+        y: 128
+        width: 14
+        height: 44
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9394783f2f377f5f0800000000000000
+      internalID: -722981727864665799
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "TopDownHouse_FurnitureState1 \u2014 \u043A\u043E\u043F\u0438\u044F_21"
+      rect:
+        serializedVersion: 2
+        x: 97
+        y: 130
+        width: 15
+        height: 46
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d2306584c6e4eefb0800000000000000
+      internalID: -4616666341031148755
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "TopDownHouse_FurnitureState1 \u2014 \u043A\u043E\u043F\u0438\u044F_22"
+      rect:
+        serializedVersion: 2
+        x: 116
+        y: 130
+        width: 24
+        height: 44
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c8a27d948070c2ac0800000000000000
+      internalID: -3878717446892868980
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "TopDownHouse_FurnitureState1 \u2014 \u043A\u043E\u043F\u0438\u044F_23"
+      rect:
+        serializedVersion: 2
+        x: 148
+        y: 135
+        width: 24
+        height: 41
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4544ed8b896edddd0800000000000000
+      internalID: -2459556277863431084
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "TopDownHouse_FurnitureState1 \u2014 \u043A\u043E\u043F\u0438\u044F_24"
+      rect:
+        serializedVersion: 2
+        x: 176
+        y: 135
+        width: 23
+        height: 36
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2dc274553edc52840800000000000000
+      internalID: 5198787721141103826
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "TopDownHouse_FurnitureState1 \u2014 \u043A\u043E\u043F\u0438\u044F_25"
+      rect:
+        serializedVersion: 2
+        x: 3
+        y: 97
+        width: 10
+        height: 23
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4c63ddc20c345a290800000000000000
+      internalID: -7879817480349337916
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "TopDownHouse_FurnitureState1 \u2014 \u043A\u043E\u043F\u0438\u044F_26"
+      rect:
+        serializedVersion: 2
+        x: 21
+        y: 92
+        width: 115
+        height: 35
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 841191f0980cf7be0800000000000000
+      internalID: -1477250457857879736
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "TopDownHouse_FurnitureState1 \u2014 \u043A\u043E\u043F\u0438\u044F_27"
+      rect:
+        serializedVersion: 2
+        x: 144
+        y: 96
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 83c6285b2619b1fd0800000000000000
+      internalID: -2370140925742388168
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "TopDownHouse_FurnitureState1 \u2014 \u043A\u043E\u043F\u0438\u044F_28"
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 36
+        width: 22
+        height: 55
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c80fcde507962a240800000000000000
+      internalID: 4801516084079161484
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "TopDownHouse_FurnitureState1 \u2014 \u043A\u043E\u043F\u0438\u044F_29"
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 32
+        width: 49
+        height: 14
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 396040a81be8688a0800000000000000
+      internalID: -6303193735282555245
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "TopDownHouse_FurnitureState1 \u2014 \u043A\u043E\u043F\u0438\u044F_30"
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 4
+        width: 13
+        height: 23
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4e51a1991b03931a0800000000000000
+      internalID: -6829373820594678300
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "TopDownHouse_FurnitureState1 \u2014 \u043A\u043E\u043F\u0438\u044F_31"
+      rect:
+        serializedVersion: 2
+        x: 23
+        y: 1
+        width: 19
+        height: 29
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: be676ff5d9d45e240800000000000000
+      internalID: 4820344314485176043
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "TopDownHouse_FurnitureState1 \u2014 \u043A\u043E\u043F\u0438\u044F_32"
+      rect:
+        serializedVersion: 2
+        x: 51
+        y: 1
+        width: 25
+        height: 22
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c4960805e830092f0800000000000000
+      internalID: -968270010113824436
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "TopDownHouse_FurnitureState1 \u2014 \u043A\u043E\u043F\u0438\u044F_33"
+      rect:
+        serializedVersion: 2
+        x: 82
+        y: 1
+        width: 42
+        height: 23
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6ad12d8b1c030eac0800000000000000
+      internalID: -3828006074677322330
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "TopDownHouse_FurnitureState1 \u2014 \u043A\u043E\u043F\u0438\u044F_34"
+      rect:
+        serializedVersion: 2
+        x: 177
+        y: 1
+        width: 30
+        height: 25
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9d94639b05dc83610800000000000000
+      internalID: 1601255414118631897
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: f4ed2ea2aa4accc4a9ff300a7bb15f3c
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":4.0,"y":4.0},"gridSpriteSize":{"x":32.0,"y":32.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":0,"keepEmptyRects":false,"isAlternate":false}'
+    nameFileIdTable:
+      "TopDownHouse_FurnitureState1 \u2014 \u043A\u043E\u043F\u0438\u044F_0": -8292403034814192043
+      "TopDownHouse_FurnitureState1 \u2014 \u043A\u043E\u043F\u0438\u044F_1": -3557711518511573835
+      "TopDownHouse_FurnitureState1 \u2014 \u043A\u043E\u043F\u0438\u044F_10": -8694523295127566216
+      "TopDownHouse_FurnitureState1 \u2014 \u043A\u043E\u043F\u0438\u044F_11": 3852837265244731751
+      "TopDownHouse_FurnitureState1 \u2014 \u043A\u043E\u043F\u0438\u044F_12": 7650224113739476627
+      "TopDownHouse_FurnitureState1 \u2014 \u043A\u043E\u043F\u0438\u044F_13": 3199117524813389386
+      "TopDownHouse_FurnitureState1 \u2014 \u043A\u043E\u043F\u0438\u044F_14": -8063942218917974943
+      "TopDownHouse_FurnitureState1 \u2014 \u043A\u043E\u043F\u0438\u044F_15": 8277212276609249633
+      "TopDownHouse_FurnitureState1 \u2014 \u043A\u043E\u043F\u0438\u044F_16": 2473562217866392877
+      "TopDownHouse_FurnitureState1 \u2014 \u043A\u043E\u043F\u0438\u044F_17": 3468627032806607907
+      "TopDownHouse_FurnitureState1 \u2014 \u043A\u043E\u043F\u0438\u044F_18": -629901153860801646
+      "TopDownHouse_FurnitureState1 \u2014 \u043A\u043E\u043F\u0438\u044F_19": 3285005489110318829
+      "TopDownHouse_FurnitureState1 \u2014 \u043A\u043E\u043F\u0438\u044F_2": 1377068899945345293
+      "TopDownHouse_FurnitureState1 \u2014 \u043A\u043E\u043F\u0438\u044F_20": -722981727864665799
+      "TopDownHouse_FurnitureState1 \u2014 \u043A\u043E\u043F\u0438\u044F_21": -4616666341031148755
+      "TopDownHouse_FurnitureState1 \u2014 \u043A\u043E\u043F\u0438\u044F_22": -3878717446892868980
+      "TopDownHouse_FurnitureState1 \u2014 \u043A\u043E\u043F\u0438\u044F_23": -2459556277863431084
+      "TopDownHouse_FurnitureState1 \u2014 \u043A\u043E\u043F\u0438\u044F_24": 5198787721141103826
+      "TopDownHouse_FurnitureState1 \u2014 \u043A\u043E\u043F\u0438\u044F_25": -7879817480349337916
+      "TopDownHouse_FurnitureState1 \u2014 \u043A\u043E\u043F\u0438\u044F_26": -1477250457857879736
+      "TopDownHouse_FurnitureState1 \u2014 \u043A\u043E\u043F\u0438\u044F_27": -2370140925742388168
+      "TopDownHouse_FurnitureState1 \u2014 \u043A\u043E\u043F\u0438\u044F_28": 4801516084079161484
+      "TopDownHouse_FurnitureState1 \u2014 \u043A\u043E\u043F\u0438\u044F_29": -6303193735282555245
+      "TopDownHouse_FurnitureState1 \u2014 \u043A\u043E\u043F\u0438\u044F_3": 6186663943449826317
+      "TopDownHouse_FurnitureState1 \u2014 \u043A\u043E\u043F\u0438\u044F_30": -6829373820594678300
+      "TopDownHouse_FurnitureState1 \u2014 \u043A\u043E\u043F\u0438\u044F_31": 4820344314485176043
+      "TopDownHouse_FurnitureState1 \u2014 \u043A\u043E\u043F\u0438\u044F_32": -968270010113824436
+      "TopDownHouse_FurnitureState1 \u2014 \u043A\u043E\u043F\u0438\u044F_33": -3828006074677322330
+      "TopDownHouse_FurnitureState1 \u2014 \u043A\u043E\u043F\u0438\u044F_34": 1601255414118631897
+      "TopDownHouse_FurnitureState1 \u2014 \u043A\u043E\u043F\u0438\u044F_4": -3680169150188147956
+      "TopDownHouse_FurnitureState1 \u2014 \u043A\u043E\u043F\u0438\u044F_5": 7108202587353892847
+      "TopDownHouse_FurnitureState1 \u2014 \u043A\u043E\u043F\u0438\u044F_6": 771194942847120618
+      "TopDownHouse_FurnitureState1 \u2014 \u043A\u043E\u043F\u0438\u044F_7": 7119569195950086147
+      "TopDownHouse_FurnitureState1 \u2014 \u043A\u043E\u043F\u0438\u044F_8": 5479456697080567030
+      "TopDownHouse_FurnitureState1 \u2014 \u043A\u043E\u043F\u0438\u044F_9": -5923328372217534937
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

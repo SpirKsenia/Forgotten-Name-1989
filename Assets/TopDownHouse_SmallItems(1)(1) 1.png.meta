@@ -1,0 +1,1789 @@
+fileFormatVersion: 2
+guid: 073089f4b8ec9c441808d61a102f24a8
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 7005254419621917565
+    second: TopDownHouse_SmallItems(1)(1) 1_0
+  - first:
+      213: -958336997836458579
+    second: TopDownHouse_SmallItems(1)(1) 1_1
+  - first:
+      213: 1337443894321902295
+    second: TopDownHouse_SmallItems(1)(1) 1_2
+  - first:
+      213: -3161662189913568207
+    second: TopDownHouse_SmallItems(1)(1) 1_3
+  - first:
+      213: -5160881289848595980
+    second: TopDownHouse_SmallItems(1)(1) 1_4
+  - first:
+      213: -6550756950849516230
+    second: TopDownHouse_SmallItems(1)(1) 1_5
+  - first:
+      213: 926208993468514690
+    second: TopDownHouse_SmallItems(1)(1) 1_6
+  - first:
+      213: -8579149449237600631
+    second: TopDownHouse_SmallItems(1)(1) 1_7
+  - first:
+      213: -4381425611681885553
+    second: TopDownHouse_SmallItems(1)(1) 1_8
+  - first:
+      213: 8333031356928565533
+    second: TopDownHouse_SmallItems(1)(1) 1_9
+  - first:
+      213: 5368572045768549583
+    second: TopDownHouse_SmallItems(1)(1) 1_10
+  - first:
+      213: -7668878211337841394
+    second: TopDownHouse_SmallItems(1)(1) 1_11
+  - first:
+      213: -5589263963576262384
+    second: TopDownHouse_SmallItems(1)(1) 1_12
+  - first:
+      213: -3050771695968295520
+    second: TopDownHouse_SmallItems(1)(1) 1_13
+  - first:
+      213: -1943289754452274803
+    second: TopDownHouse_SmallItems(1)(1) 1_14
+  - first:
+      213: 8925887325780449681
+    second: TopDownHouse_SmallItems(1)(1) 1_15
+  - first:
+      213: 9208481727433401667
+    second: TopDownHouse_SmallItems(1)(1) 1_16
+  - first:
+      213: -4218604196868616384
+    second: TopDownHouse_SmallItems(1)(1) 1_17
+  - first:
+      213: -8810277127057432675
+    second: TopDownHouse_SmallItems(1)(1) 1_18
+  - first:
+      213: -6650248977780345524
+    second: TopDownHouse_SmallItems(1)(1) 1_19
+  - first:
+      213: 9064310085687868139
+    second: TopDownHouse_SmallItems(1)(1) 1_20
+  - first:
+      213: 3305181601222827373
+    second: TopDownHouse_SmallItems(1)(1) 1_21
+  - first:
+      213: 6442517132778451040
+    second: TopDownHouse_SmallItems(1)(1) 1_22
+  - first:
+      213: -2183933460779358194
+    second: TopDownHouse_SmallItems(1)(1) 1_23
+  - first:
+      213: 1553858619106172994
+    second: TopDownHouse_SmallItems(1)(1) 1_24
+  - first:
+      213: 852263121528740550
+    second: TopDownHouse_SmallItems(1)(1) 1_25
+  - first:
+      213: -8397524758107834375
+    second: TopDownHouse_SmallItems(1)(1) 1_26
+  - first:
+      213: -4470932774034483392
+    second: TopDownHouse_SmallItems(1)(1) 1_27
+  - first:
+      213: 4359965765063412092
+    second: TopDownHouse_SmallItems(1)(1) 1_28
+  - first:
+      213: -856145073655525634
+    second: TopDownHouse_SmallItems(1)(1) 1_29
+  - first:
+      213: -6518689828557344595
+    second: TopDownHouse_SmallItems(1)(1) 1_30
+  - first:
+      213: -6639403242475414410
+    second: TopDownHouse_SmallItems(1)(1) 1_31
+  - first:
+      213: 5440755683315542280
+    second: TopDownHouse_SmallItems(1)(1) 1_32
+  - first:
+      213: -5991517317351226500
+    second: TopDownHouse_SmallItems(1)(1) 1_33
+  - first:
+      213: -7434709275704964186
+    second: TopDownHouse_SmallItems(1)(1) 1_34
+  - first:
+      213: 8067726893810581007
+    second: TopDownHouse_SmallItems(1)(1) 1_35
+  - first:
+      213: -5801588780645263827
+    second: TopDownHouse_SmallItems(1)(1) 1_36
+  - first:
+      213: 7725238988699988565
+    second: TopDownHouse_SmallItems(1)(1) 1_37
+  - first:
+      213: 6450705842613956372
+    second: TopDownHouse_SmallItems(1)(1) 1_38
+  - first:
+      213: 8694720617049325895
+    second: TopDownHouse_SmallItems(1)(1) 1_39
+  - first:
+      213: -2453350128052680776
+    second: TopDownHouse_SmallItems(1)(1) 1_40
+  - first:
+      213: -7866854946159686889
+    second: TopDownHouse_SmallItems(1)(1) 1_41
+  - first:
+      213: 7989438673672261411
+    second: TopDownHouse_SmallItems(1)(1) 1_42
+  - first:
+      213: 7893921218541440224
+    second: TopDownHouse_SmallItems(1)(1) 1_43
+  - first:
+      213: -7567986409886682062
+    second: TopDownHouse_SmallItems(1)(1) 1_44
+  - first:
+      213: 711843478284386010
+    second: TopDownHouse_SmallItems(1)(1) 1_45
+  - first:
+      213: -3034316536356279166
+    second: TopDownHouse_SmallItems(1)(1) 1_46
+  - first:
+      213: 6868425796604643619
+    second: TopDownHouse_SmallItems(1)(1) 1_47
+  - first:
+      213: -5949690924361789539
+    second: TopDownHouse_SmallItems(1)(1) 1_48
+  - first:
+      213: 5661326641522468831
+    second: TopDownHouse_SmallItems(1)(1) 1_49
+  - first:
+      213: 1244502043050447153
+    second: TopDownHouse_SmallItems(1)(1) 1_50
+  - first:
+      213: 1952510556444096826
+    second: TopDownHouse_SmallItems(1)(1) 1_51
+  - first:
+      213: -8734788777473016552
+    second: TopDownHouse_SmallItems(1)(1) 1_52
+  - first:
+      213: 2453776436224567144
+    second: TopDownHouse_SmallItems(1)(1) 1_53
+  - first:
+      213: 7014478192706051356
+    second: TopDownHouse_SmallItems(1)(1) 1_54
+  - first:
+      213: -5590342906964821625
+    second: TopDownHouse_SmallItems(1)(1) 1_55
+  - first:
+      213: -7044332582861394231
+    second: TopDownHouse_SmallItems(1)(1) 1_56
+  - first:
+      213: -3308118969313978710
+    second: TopDownHouse_SmallItems(1)(1) 1_57
+  - first:
+      213: -4785067138123833646
+    second: TopDownHouse_SmallItems(1)(1) 1_58
+  - first:
+      213: -5831005175375901585
+    second: TopDownHouse_SmallItems(1)(1) 1_59
+  - first:
+      213: -1395954744243011138
+    second: TopDownHouse_SmallItems(1)(1) 1_60
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 16
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: TopDownHouse_SmallItems(1)(1) 1_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 112
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d73bcca77c9a73160800000000000000
+      internalID: 7005254419621917565
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TopDownHouse_SmallItems(1)(1) 1_1
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 112
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: da5f7d4f39d43b2f0800000000000000
+      internalID: -958336997836458579
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TopDownHouse_SmallItems(1)(1) 1_2
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 112
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7d27214c22e8f8210800000000000000
+      internalID: 1337443894321902295
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TopDownHouse_SmallItems(1)(1) 1_3
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 112
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 13c0b6e4df48f14d0800000000000000
+      internalID: -3161662189913568207
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TopDownHouse_SmallItems(1)(1) 1_4
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 112
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4f95d967fcdd068b0800000000000000
+      internalID: -5160881289848595980
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TopDownHouse_SmallItems(1)(1) 1_5
+      rect:
+        serializedVersion: 2
+        x: 80
+        y: 112
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a3d81b6b2490715a0800000000000000
+      internalID: -6550756950849516230
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TopDownHouse_SmallItems(1)(1) 1_6
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 112
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 281867b1c2e8adc00800000000000000
+      internalID: 926208993468514690
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TopDownHouse_SmallItems(1)(1) 1_7
+      rect:
+        serializedVersion: 2
+        x: 112
+        y: 112
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 986643bb70db0f880800000000000000
+      internalID: -8579149449237600631
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TopDownHouse_SmallItems(1)(1) 1_8
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 96
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f8217e5be9c0233c0800000000000000
+      internalID: -4381425611681885553
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TopDownHouse_SmallItems(1)(1) 1_9
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 96
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d112beb6edfd4a370800000000000000
+      internalID: 8333031356928565533
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TopDownHouse_SmallItems(1)(1) 1_10
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 96
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fc4602be4dff08a40800000000000000
+      internalID: 5368572045768549583
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TopDownHouse_SmallItems(1)(1) 1_11
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 96
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e059973f5eba29590800000000000000
+      internalID: -7668878211337841394
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TopDownHouse_SmallItems(1)(1) 1_12
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 96
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 011252fc902fe62b0800000000000000
+      internalID: -5589263963576262384
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TopDownHouse_SmallItems(1)(1) 1_13
+      rect:
+        serializedVersion: 2
+        x: 80
+        y: 96
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0a56ef26e4b79a5d0800000000000000
+      internalID: -3050771695968295520
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TopDownHouse_SmallItems(1)(1) 1_14
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 96
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d81573aa34c0805e0800000000000000
+      internalID: -1943289754452274803
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TopDownHouse_SmallItems(1)(1) 1_15
+      rect:
+        serializedVersion: 2
+        x: 112
+        y: 96
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1991e4e3b3f1fdb70800000000000000
+      internalID: 8925887325780449681
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TopDownHouse_SmallItems(1)(1) 1_16
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 80
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 345e75ca7591bcf70800000000000000
+      internalID: 9208481727433401667
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TopDownHouse_SmallItems(1)(1) 1_17
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 80
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 04f8ca585d18475c0800000000000000
+      internalID: -4218604196868616384
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TopDownHouse_SmallItems(1)(1) 1_18
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 80
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d9f1efcb1ab9bb580800000000000000
+      internalID: -8810277127057432675
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TopDownHouse_SmallItems(1)(1) 1_19
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 80
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c457f7b0ac195b3a0800000000000000
+      internalID: -6650248977780345524
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TopDownHouse_SmallItems(1)(1) 1_20
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 80
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bea7a678ff5eacd70800000000000000
+      internalID: 9064310085687868139
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TopDownHouse_SmallItems(1)(1) 1_21
+      rect:
+        serializedVersion: 2
+        x: 80
+        y: 80
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d6d1b0b972d5edd20800000000000000
+      internalID: 3305181601222827373
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TopDownHouse_SmallItems(1)(1) 1_22
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 80
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 060b0a6c23b686950800000000000000
+      internalID: 6442517132778451040
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TopDownHouse_SmallItems(1)(1) 1_23
+      rect:
+        serializedVersion: 2
+        x: 112
+        y: 80
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e082821a61c11b1e0800000000000000
+      internalID: -2183933460779358194
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TopDownHouse_SmallItems(1)(1) 1_24
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 64
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 240a00f6e2a609510800000000000000
+      internalID: 1553858619106172994
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TopDownHouse_SmallItems(1)(1) 1_25
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 64
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6cad2e52bc8d3db00800000000000000
+      internalID: 852263121528740550
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TopDownHouse_SmallItems(1)(1) 1_26
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 64
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9f73f6879bff57b80800000000000000
+      internalID: -8397524758107834375
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TopDownHouse_SmallItems(1)(1) 1_27
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 64
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 047d50d745e04f1c0800000000000000
+      internalID: -4470932774034483392
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TopDownHouse_SmallItems(1)(1) 1_28
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 64
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c79087363c5b18c30800000000000000
+      internalID: 4359965765063412092
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TopDownHouse_SmallItems(1)(1) 1_29
+      rect:
+        serializedVersion: 2
+        x: 80
+        y: 64
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: efecf80779c5e14f0800000000000000
+      internalID: -856145073655525634
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TopDownHouse_SmallItems(1)(1) 1_30
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 64
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: da033ef6326f885a0800000000000000
+      internalID: -6518689828557344595
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TopDownHouse_SmallItems(1)(1) 1_31
+      rect:
+        serializedVersion: 2
+        x: 112
+        y: 64
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 67c1da39de91cd3a0800000000000000
+      internalID: -6639403242475414410
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TopDownHouse_SmallItems(1)(1) 1_32
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 48
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 809e5b5b772718b40800000000000000
+      internalID: 5440755683315542280
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TopDownHouse_SmallItems(1)(1) 1_33
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 48
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c73cda98ebad9dca0800000000000000
+      internalID: -5991517317351226500
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TopDownHouse_SmallItems(1)(1) 1_34
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 48
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6abcd45fd4b92d890800000000000000
+      internalID: -7434709275704964186
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TopDownHouse_SmallItems(1)(1) 1_35
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 48
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f0ef1728dd256ff60800000000000000
+      internalID: 8067726893810581007
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TopDownHouse_SmallItems(1)(1) 1_36
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 48
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d265fbcfdbd9c7fa0800000000000000
+      internalID: -5801588780645263827
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TopDownHouse_SmallItems(1)(1) 1_37
+      rect:
+        serializedVersion: 2
+        x: 80
+        y: 48
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 552f57e1eef853b60800000000000000
+      internalID: 7725238988699988565
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TopDownHouse_SmallItems(1)(1) 1_38
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 48
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 41faa8b59c2858950800000000000000
+      internalID: 6450705842613956372
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TopDownHouse_SmallItems(1)(1) 1_39
+      rect:
+        serializedVersion: 2
+        x: 112
+        y: 48
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7418d78a55ad9a870800000000000000
+      internalID: 8694720617049325895
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TopDownHouse_SmallItems(1)(1) 1_40
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 32
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8b7c2c39e03f3fdd0800000000000000
+      internalID: -2453350128052680776
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TopDownHouse_SmallItems(1)(1) 1_41
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 32
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 71b80aa5b1153d290800000000000000
+      internalID: -7866854946159686889
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TopDownHouse_SmallItems(1)(1) 1_42
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 32
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 32fc003d42030ee60800000000000000
+      internalID: 7989438673672261411
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TopDownHouse_SmallItems(1)(1) 1_43
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 32
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0ecc4144687dc8d60800000000000000
+      internalID: 7893921218541440224
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TopDownHouse_SmallItems(1)(1) 1_44
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 32
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 23478b5057c19f690800000000000000
+      internalID: -7567986409886682062
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TopDownHouse_SmallItems(1)(1) 1_45
+      rect:
+        serializedVersion: 2
+        x: 80
+        y: 32
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: adeb1da3fd9f0e900800000000000000
+      internalID: 711843478284386010
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TopDownHouse_SmallItems(1)(1) 1_46
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 32
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 28ce36acf21f3e5d0800000000000000
+      internalID: -3034316536356279166
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TopDownHouse_SmallItems(1)(1) 1_47
+      rect:
+        serializedVersion: 2
+        x: 112
+        y: 32
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 329cfbc1fdc815f50800000000000000
+      internalID: 6868425796604643619
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TopDownHouse_SmallItems(1)(1) 1_48
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 16
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d9fcc0a80a37e6da0800000000000000
+      internalID: -5949690924361789539
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TopDownHouse_SmallItems(1)(1) 1_49
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 16
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fd7e661e592119e40800000000000000
+      internalID: 5661326641522468831
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TopDownHouse_SmallItems(1)(1) 1_50
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 16
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1311546b30c554110800000000000000
+      internalID: 1244502043050447153
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TopDownHouse_SmallItems(1)(1) 1_51
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 16
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a39fc099106b81b10800000000000000
+      internalID: 1952510556444096826
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TopDownHouse_SmallItems(1)(1) 1_52
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 16
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 81df6a2c2ebc7c680800000000000000
+      internalID: -8734788777473016552
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TopDownHouse_SmallItems(1)(1) 1_53
+      rect:
+        serializedVersion: 2
+        x: 80
+        y: 16
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 867a3670ba09d0220800000000000000
+      internalID: 2453776436224567144
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TopDownHouse_SmallItems(1)(1) 1_54
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 16
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c1dd7f080ce685160800000000000000
+      internalID: 7014478192706051356
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TopDownHouse_SmallItems(1)(1) 1_55
+      rect:
+        serializedVersion: 2
+        x: 112
+        y: 16
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 789bcb9bebc1b62b0800000000000000
+      internalID: -5590342906964821625
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TopDownHouse_SmallItems(1)(1) 1_56
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9ce26de96d08d3e90800000000000000
+      internalID: -7044332582861394231
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TopDownHouse_SmallItems(1)(1) 1_57
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 0
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aa61f4713533712d0800000000000000
+      internalID: -3308118969313978710
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TopDownHouse_SmallItems(1)(1) 1_58
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 0
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2dedbbd4ac6089db0800000000000000
+      internalID: -4785067138123833646
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TopDownHouse_SmallItems(1)(1) 1_59
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 0
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f6c414edfab141fa0800000000000000
+      internalID: -5831005175375901585
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TopDownHouse_SmallItems(1)(1) 1_60
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 0
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eb1cfd26e8290ace0800000000000000
+      internalID: -1395954744243011138
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TopDownHouse_SmallItems(1)(1) 1_61
+      rect:
+        serializedVersion: 2
+        x: 80
+        y: 0
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 437be34e95c5b57479eb5776aa0bb843
+      internalID: -160397092
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TopDownHouse_SmallItems(1)(1) 1_62
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 0
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: de133fe5a4f8f7247ab1921ed8f3423e
+      internalID: 930693197
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TopDownHouse_SmallItems(1)(1) 1_63
+      rect:
+        serializedVersion: 2
+        x: 112
+        y: 0
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 888db765c55818b4ea014498b2819289
+      internalID: 874627113
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 794684bfd0a0ec14d873da23018ff77a
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":1.0,"y":1.0},"gridSpriteSize":{"x":16.0,"y":16.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":1,"keepEmptyRects":false,"isAlternate":false}'
+    nameFileIdTable:
+      TopDownHouse_SmallItems(1)(1) 1_0: 7005254419621917565
+      TopDownHouse_SmallItems(1)(1) 1_1: -958336997836458579
+      TopDownHouse_SmallItems(1)(1) 1_10: 5368572045768549583
+      TopDownHouse_SmallItems(1)(1) 1_11: -7668878211337841394
+      TopDownHouse_SmallItems(1)(1) 1_12: -5589263963576262384
+      TopDownHouse_SmallItems(1)(1) 1_13: -3050771695968295520
+      TopDownHouse_SmallItems(1)(1) 1_14: -1943289754452274803
+      TopDownHouse_SmallItems(1)(1) 1_15: 8925887325780449681
+      TopDownHouse_SmallItems(1)(1) 1_16: 9208481727433401667
+      TopDownHouse_SmallItems(1)(1) 1_17: -4218604196868616384
+      TopDownHouse_SmallItems(1)(1) 1_18: -8810277127057432675
+      TopDownHouse_SmallItems(1)(1) 1_19: -6650248977780345524
+      TopDownHouse_SmallItems(1)(1) 1_2: 1337443894321902295
+      TopDownHouse_SmallItems(1)(1) 1_20: 9064310085687868139
+      TopDownHouse_SmallItems(1)(1) 1_21: 3305181601222827373
+      TopDownHouse_SmallItems(1)(1) 1_22: 6442517132778451040
+      TopDownHouse_SmallItems(1)(1) 1_23: -2183933460779358194
+      TopDownHouse_SmallItems(1)(1) 1_24: 1553858619106172994
+      TopDownHouse_SmallItems(1)(1) 1_25: 852263121528740550
+      TopDownHouse_SmallItems(1)(1) 1_26: -8397524758107834375
+      TopDownHouse_SmallItems(1)(1) 1_27: -4470932774034483392
+      TopDownHouse_SmallItems(1)(1) 1_28: 4359965765063412092
+      TopDownHouse_SmallItems(1)(1) 1_29: -856145073655525634
+      TopDownHouse_SmallItems(1)(1) 1_3: -3161662189913568207
+      TopDownHouse_SmallItems(1)(1) 1_30: -6518689828557344595
+      TopDownHouse_SmallItems(1)(1) 1_31: -6639403242475414410
+      TopDownHouse_SmallItems(1)(1) 1_32: 5440755683315542280
+      TopDownHouse_SmallItems(1)(1) 1_33: -5991517317351226500
+      TopDownHouse_SmallItems(1)(1) 1_34: -7434709275704964186
+      TopDownHouse_SmallItems(1)(1) 1_35: 8067726893810581007
+      TopDownHouse_SmallItems(1)(1) 1_36: -5801588780645263827
+      TopDownHouse_SmallItems(1)(1) 1_37: 7725238988699988565
+      TopDownHouse_SmallItems(1)(1) 1_38: 6450705842613956372
+      TopDownHouse_SmallItems(1)(1) 1_39: 8694720617049325895
+      TopDownHouse_SmallItems(1)(1) 1_4: -5160881289848595980
+      TopDownHouse_SmallItems(1)(1) 1_40: -2453350128052680776
+      TopDownHouse_SmallItems(1)(1) 1_41: -7866854946159686889
+      TopDownHouse_SmallItems(1)(1) 1_42: 7989438673672261411
+      TopDownHouse_SmallItems(1)(1) 1_43: 7893921218541440224
+      TopDownHouse_SmallItems(1)(1) 1_44: -7567986409886682062
+      TopDownHouse_SmallItems(1)(1) 1_45: 711843478284386010
+      TopDownHouse_SmallItems(1)(1) 1_46: -3034316536356279166
+      TopDownHouse_SmallItems(1)(1) 1_47: 6868425796604643619
+      TopDownHouse_SmallItems(1)(1) 1_48: -5949690924361789539
+      TopDownHouse_SmallItems(1)(1) 1_49: 5661326641522468831
+      TopDownHouse_SmallItems(1)(1) 1_5: -6550756950849516230
+      TopDownHouse_SmallItems(1)(1) 1_50: 1244502043050447153
+      TopDownHouse_SmallItems(1)(1) 1_51: 1952510556444096826
+      TopDownHouse_SmallItems(1)(1) 1_52: -8734788777473016552
+      TopDownHouse_SmallItems(1)(1) 1_53: 2453776436224567144
+      TopDownHouse_SmallItems(1)(1) 1_54: 7014478192706051356
+      TopDownHouse_SmallItems(1)(1) 1_55: -5590342906964821625
+      TopDownHouse_SmallItems(1)(1) 1_56: -7044332582861394231
+      TopDownHouse_SmallItems(1)(1) 1_57: -3308118969313978710
+      TopDownHouse_SmallItems(1)(1) 1_58: -4785067138123833646
+      TopDownHouse_SmallItems(1)(1) 1_59: -5831005175375901585
+      TopDownHouse_SmallItems(1)(1) 1_6: 926208993468514690
+      TopDownHouse_SmallItems(1)(1) 1_60: -1395954744243011138
+      TopDownHouse_SmallItems(1)(1) 1_61: -160397092
+      TopDownHouse_SmallItems(1)(1) 1_62: 930693197
+      TopDownHouse_SmallItems(1)(1) 1_63: 874627113
+      TopDownHouse_SmallItems(1)(1) 1_7: -8579149449237600631
+      TopDownHouse_SmallItems(1)(1) 1_8: -4381425611681885553
+      TopDownHouse_SmallItems(1)(1) 1_9: 8333031356928565533
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
