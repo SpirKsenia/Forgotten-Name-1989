@@ -28,7 +28,7 @@ public class PauseMenuManager : MonoBehaviour
 
     void OnSceneLoaded(Scene scene, LoadSceneMode mode)
     {
-        bool isMainMenu = (scene.name == mainMenuSceneName);
+        bool isMainMenu = (scene.name == mainMenuSceneName || scene.name == "Intro");
         if (gameplayHUD != null)
         {
             gameplayHUD.SetActive(!isMainMenu);
@@ -62,7 +62,7 @@ public class PauseMenuManager : MonoBehaviour
         isPaused = false;
         if (pausePanel != null) pausePanel.SetActive(false);
 
-        lastSavedRoom = SceneManager.GetActiveScene().name;
+        if (gameplayHUD != null) gameplayHUD.SetActive(false);
         PlayerPrefs.SetString("SavedRoom", lastSavedRoom);
         PlayerPrefs.Save();
 

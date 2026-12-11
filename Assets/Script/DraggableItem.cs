@@ -67,11 +67,10 @@ public class DraggableItem : MonoBehaviour, IBeginDragHandler, IEndDragHandler, 
 
     public void OnEndDrag(PointerEventData eventData)
     {
-        if (!isDragging || canvas == null)
-            return;
-
+        if (canvasGroup != null) canvasGroup.blocksRaycasts = true;
         isDragging = false;
-        CheckDropOnWorldObject();
+
+        CheckDropOnWorldObject(eventData.position);
 
         if (originalParent != null)
         {
@@ -79,14 +78,36 @@ public class DraggableItem : MonoBehaviour, IBeginDragHandler, IEndDragHandler, 
             rectTransform.localPosition = originalLocalPosition;
             rectTransform.sizeDelta = originalSizeDelta;
         }
-        canvasGroup.blocksRaycasts = true;
+       
         canvasGroup.alpha = 1f;
     }
 
-    private void CheckDropOnWorldObject()
+    private void CheckDropOnWorldObject(Vector2 screenPosition)
     {
         Vector2 worldPoint = Camera.main.ScreenToWorldPoint(Input.mousePosition);
         Collider2D[] hitColliders = Physics2D.OverlapPointAll(worldPoint);
+
+        if (itemName.Trim() == "glasses")
+        {
+            foreach (Collider2D hitCollider in hitColliders)
+            {
+                if (hitCollider.CompareTag("Player")) {
+                    if (GlassesVisionManager.Instance != null)
+                    {
+                        GlassesVisionManager.Instance.PutOnGlasses();
+
+                        if (InventoryManager.instance != null && InventoryManager.instance.inventoryWindow != null)
+                        {
+                            InventoryManager.instance.inventoryWindow.SetActive(false);
+                        }
+                    }
+                    return;
+                }
+            }
+            return;
+        }
+
+
 
         foreach (Collider2D hitCollider in hitColliders)
         {
