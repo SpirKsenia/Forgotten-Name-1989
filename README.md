@@ -5,6 +5,12 @@
 **[Скачать последнюю версию (Android APK)](../../releases/latest)**
 (Установить на Android (при необходимости разрешить установку из неизвестных источников)).
 
+## Скриншоты
+<img width="48%" alt="image" src="https://github.com/user-attachments/assets/6b93102e-f338-41b7-9aff-5f78f02502fc" />
+<img width="48%" alt="image" src="https://github.com/user-attachments/assets/3763456b-6f60-4730-a8c6-eab86e82cdd1" />
+<img width="48%" alt="image" src="https://github.com/user-attachments/assets/356419cc-e922-4e8c-8ac2-ab353561beaf" />
+<img width="48%" alt="image" src="https://github.com/user-attachments/assets/0c18bcd0-e1b2-433e-85cf-5dd449db06ed" />
+
 ## Сюжет
 Главный герой просыпается в доме, где живёт со своими родителями. Однако его что-то смущает, и, собирая воспоминания, он пытается понять, что случилось, почему он видит тени и замечает другие нестыковки. Герою предстоит решать загадки, исследовать комнаты и собирать фрагменты памяти, чтобы найти ответ.
 
@@ -22,3 +28,6 @@
 ## Инструменты
 1. **Движок:** Unity 6
 2. **Язык программирования:** C#
+
+
+
