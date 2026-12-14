@@ -22,7 +22,10 @@ public class SearchableFurniture : MonoBehaviour
 
     private Transform playerTransform;
     private Collider2D objCollider;
-    void Start()
+
+   
+
+void Start()
     {
         objCollider = GetComponent<Collider2D>();
         GameObject playerObj = GameObject.Find("player");
